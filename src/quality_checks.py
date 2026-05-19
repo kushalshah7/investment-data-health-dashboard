@@ -3,6 +3,7 @@ from __future__ import annotations
 import sqlite3
 import sys
 from pathlib import Path
+import hashlib
 
 import numpy as np
 import pandas as pd
@@ -22,6 +23,15 @@ DOMAIN_OWNER = {
     "Performance Returns": "Performance Ops",
 }
 
+DOMAIN_OFFSET = {
+    "Client Master Data": 0.4,
+    "Securities Reference Data": 0.1,
+    "Positions": 0.7,
+    "Trades": 0.3,
+    "Share Prices": 0.5,
+    "Performance Returns": 0.2,
+}
+
 
 def _result(domain: str, check: str, severity: str, failed: int, checked: int, region: str, run_ts: pd.Timestamp) -> dict:
     rate = 0 if checked == 0 else round(failed / checked * 100, 2)
@@ -32,7 +42,7 @@ def _result(domain: str, check: str, severity: str, failed: int, checked: int, r
     else:
         rag = rag_for_score(100 - rate)
     return {
-        "check_id": f"{domain[:3].upper()}-{abs(hash((domain, check, region))) % 100000:05d}",
+        "check_id": f"{domain[:3].upper()}-{int(hashlib.sha1(f'{domain}|{check}|{region}'.encode()).hexdigest()[:8], 16) % 100000:05d}",
         "domain": domain,
         "check_name": check,
         "severity": severity,
@@ -115,7 +125,7 @@ def run_quality_checks() -> None:
     for i, date in enumerate(dates):
         for domain in DOMAIN_OWNER:
             base = 96.5 + np.sin(i / 4) * 1.4 - (1.8 if domain == "Securities Reference Data" else 0)
-            daily.append({"snapshot_date": date.date(), "domain": domain, "quality_score": round(base + (hash(domain) % 7) / 10, 2)})
+            daily.append({"snapshot_date": date.date(), "domain": domain, "quality_score": round(base + DOMAIN_OFFSET[domain], 2)})
     kpi = pd.DataFrame(daily)
 
     quality.to_csv(PROCESSED_DIR / "data_quality_results.csv", index=False)

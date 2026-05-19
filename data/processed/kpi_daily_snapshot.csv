@@ -1,181 +1,181 @@
 snapshot_date,domain,quality_score
-2026-04-21,Client Master Data,96.5
+2026-04-21,Client Master Data,96.9
 2026-04-21,Securities Reference Data,94.8
-2026-04-21,Positions,96.6
-2026-04-21,Trades,97.1
-2026-04-21,Share Prices,97.1
-2026-04-21,Performance Returns,96.9
-2026-04-22,Client Master Data,96.85
+2026-04-21,Positions,97.2
+2026-04-21,Trades,96.8
+2026-04-21,Share Prices,97.0
+2026-04-21,Performance Returns,96.7
+2026-04-22,Client Master Data,97.25
 2026-04-22,Securities Reference Data,95.15
-2026-04-22,Positions,96.95
-2026-04-22,Trades,97.45
-2026-04-22,Share Prices,97.45
-2026-04-22,Performance Returns,97.25
-2026-04-23,Client Master Data,97.17
+2026-04-22,Positions,97.55
+2026-04-22,Trades,97.15
+2026-04-22,Share Prices,97.35
+2026-04-22,Performance Returns,97.05
+2026-04-23,Client Master Data,97.57
 2026-04-23,Securities Reference Data,95.47
-2026-04-23,Positions,97.27
-2026-04-23,Trades,97.77
-2026-04-23,Share Prices,97.77
-2026-04-23,Performance Returns,97.57
-2026-04-24,Client Master Data,97.45
+2026-04-23,Positions,97.87
+2026-04-23,Trades,97.47
+2026-04-23,Share Prices,97.67
+2026-04-23,Performance Returns,97.37
+2026-04-24,Client Master Data,97.85
 2026-04-24,Securities Reference Data,95.75
-2026-04-24,Positions,97.55
-2026-04-24,Trades,98.05
-2026-04-24,Share Prices,98.05
-2026-04-24,Performance Returns,97.85
-2026-04-25,Client Master Data,97.68
+2026-04-24,Positions,98.15
+2026-04-24,Trades,97.75
+2026-04-24,Share Prices,97.95
+2026-04-24,Performance Returns,97.65
+2026-04-25,Client Master Data,98.08
 2026-04-25,Securities Reference Data,95.98
-2026-04-25,Positions,97.78
-2026-04-25,Trades,98.28
-2026-04-25,Share Prices,98.28
-2026-04-25,Performance Returns,98.08
-2026-04-26,Client Master Data,97.83
+2026-04-25,Positions,98.38
+2026-04-25,Trades,97.98
+2026-04-25,Share Prices,98.18
+2026-04-25,Performance Returns,97.88
+2026-04-26,Client Master Data,98.23
 2026-04-26,Securities Reference Data,96.13
-2026-04-26,Positions,97.93
-2026-04-26,Trades,98.43
-2026-04-26,Share Prices,98.43
-2026-04-26,Performance Returns,98.23
-2026-04-27,Client Master Data,97.9
+2026-04-26,Positions,98.53
+2026-04-26,Trades,98.13
+2026-04-26,Share Prices,98.33
+2026-04-26,Performance Returns,98.03
+2026-04-27,Client Master Data,98.3
 2026-04-27,Securities Reference Data,96.2
-2026-04-27,Positions,98.0
-2026-04-27,Trades,98.5
-2026-04-27,Share Prices,98.5
-2026-04-27,Performance Returns,98.3
-2026-04-28,Client Master Data,97.88
+2026-04-27,Positions,98.6
+2026-04-27,Trades,98.2
+2026-04-27,Share Prices,98.4
+2026-04-27,Performance Returns,98.1
+2026-04-28,Client Master Data,98.28
 2026-04-28,Securities Reference Data,96.18
-2026-04-28,Positions,97.98
-2026-04-28,Trades,98.48
-2026-04-28,Share Prices,98.48
-2026-04-28,Performance Returns,98.28
-2026-04-29,Client Master Data,97.77
+2026-04-28,Positions,98.58
+2026-04-28,Trades,98.18
+2026-04-28,Share Prices,98.38
+2026-04-28,Performance Returns,98.08
+2026-04-29,Client Master Data,98.17
 2026-04-29,Securities Reference Data,96.07
-2026-04-29,Positions,97.87
-2026-04-29,Trades,98.37
-2026-04-29,Share Prices,98.37
-2026-04-29,Performance Returns,98.17
-2026-04-30,Client Master Data,97.59
+2026-04-29,Positions,98.47
+2026-04-29,Trades,98.07
+2026-04-29,Share Prices,98.27
+2026-04-29,Performance Returns,97.97
+2026-04-30,Client Master Data,97.99
 2026-04-30,Securities Reference Data,95.89
-2026-04-30,Positions,97.69
-2026-04-30,Trades,98.19
-2026-04-30,Share Prices,98.19
-2026-04-30,Performance Returns,97.99
-2026-05-01,Client Master Data,97.34
+2026-04-30,Positions,98.29
+2026-04-30,Trades,97.89
+2026-04-30,Share Prices,98.09
+2026-04-30,Performance Returns,97.79
+2026-05-01,Client Master Data,97.74
 2026-05-01,Securities Reference Data,95.64
-2026-05-01,Positions,97.44
-2026-05-01,Trades,97.94
-2026-05-01,Share Prices,97.94
-2026-05-01,Performance Returns,97.74
-2026-05-02,Client Master Data,97.03
+2026-05-01,Positions,98.04
+2026-05-01,Trades,97.64
+2026-05-01,Share Prices,97.84
+2026-05-01,Performance Returns,97.54
+2026-05-02,Client Master Data,97.43
 2026-05-02,Securities Reference Data,95.33
-2026-05-02,Positions,97.13
-2026-05-02,Trades,97.63
-2026-05-02,Share Prices,97.63
-2026-05-02,Performance Returns,97.43
-2026-05-03,Client Master Data,96.7
+2026-05-02,Positions,97.73
+2026-05-02,Trades,97.33
+2026-05-02,Share Prices,97.53
+2026-05-02,Performance Returns,97.23
+2026-05-03,Client Master Data,97.1
 2026-05-03,Securities Reference Data,95.0
-2026-05-03,Positions,96.8
-2026-05-03,Trades,97.3
-2026-05-03,Share Prices,97.3
-2026-05-03,Performance Returns,97.1
-2026-05-04,Client Master Data,96.35
+2026-05-03,Positions,97.4
+2026-05-03,Trades,97.0
+2026-05-03,Share Prices,97.2
+2026-05-03,Performance Returns,96.9
+2026-05-04,Client Master Data,96.75
 2026-05-04,Securities Reference Data,94.65
-2026-05-04,Positions,96.45
-2026-05-04,Trades,96.95
-2026-05-04,Share Prices,96.95
-2026-05-04,Performance Returns,96.75
-2026-05-05,Client Master Data,96.01
+2026-05-04,Positions,97.05
+2026-05-04,Trades,96.65
+2026-05-04,Share Prices,96.85
+2026-05-04,Performance Returns,96.55
+2026-05-05,Client Master Data,96.41
 2026-05-05,Securities Reference Data,94.31
-2026-05-05,Positions,96.11
-2026-05-05,Trades,96.61
-2026-05-05,Share Prices,96.61
-2026-05-05,Performance Returns,96.41
-2026-05-06,Client Master Data,95.7
+2026-05-05,Positions,96.71
+2026-05-05,Trades,96.31
+2026-05-05,Share Prices,96.51
+2026-05-05,Performance Returns,96.21
+2026-05-06,Client Master Data,96.1
 2026-05-06,Securities Reference Data,94.0
-2026-05-06,Positions,95.8
-2026-05-06,Trades,96.3
-2026-05-06,Share Prices,96.3
-2026-05-06,Performance Returns,96.1
-2026-05-07,Client Master Data,95.44
+2026-05-06,Positions,96.4
+2026-05-06,Trades,96.0
+2026-05-06,Share Prices,96.2
+2026-05-06,Performance Returns,95.9
+2026-05-07,Client Master Data,95.84
 2026-05-07,Securities Reference Data,93.74
-2026-05-07,Positions,95.54
-2026-05-07,Trades,96.04
-2026-05-07,Share Prices,96.04
-2026-05-07,Performance Returns,95.84
-2026-05-08,Client Master Data,95.25
+2026-05-07,Positions,96.14
+2026-05-07,Trades,95.74
+2026-05-07,Share Prices,95.94
+2026-05-07,Performance Returns,95.64
+2026-05-08,Client Master Data,95.65
 2026-05-08,Securities Reference Data,93.55
-2026-05-08,Positions,95.35
-2026-05-08,Trades,95.85
-2026-05-08,Share Prices,95.85
-2026-05-08,Performance Returns,95.65
-2026-05-09,Client Master Data,95.13
+2026-05-08,Positions,95.95
+2026-05-08,Trades,95.55
+2026-05-08,Share Prices,95.75
+2026-05-08,Performance Returns,95.45
+2026-05-09,Client Master Data,95.53
 2026-05-09,Securities Reference Data,93.43
-2026-05-09,Positions,95.23
-2026-05-09,Trades,95.73
-2026-05-09,Share Prices,95.73
-2026-05-09,Performance Returns,95.53
-2026-05-10,Client Master Data,95.1
+2026-05-09,Positions,95.83
+2026-05-09,Trades,95.43
+2026-05-09,Share Prices,95.63
+2026-05-09,Performance Returns,95.33
+2026-05-10,Client Master Data,95.5
 2026-05-10,Securities Reference Data,93.4
-2026-05-10,Positions,95.2
-2026-05-10,Trades,95.7
-2026-05-10,Share Prices,95.7
-2026-05-10,Performance Returns,95.5
-2026-05-11,Client Master Data,95.16
+2026-05-10,Positions,95.8
+2026-05-10,Trades,95.4
+2026-05-10,Share Prices,95.6
+2026-05-10,Performance Returns,95.3
+2026-05-11,Client Master Data,95.56
 2026-05-11,Securities Reference Data,93.46
-2026-05-11,Positions,95.26
-2026-05-11,Trades,95.76
-2026-05-11,Share Prices,95.76
-2026-05-11,Performance Returns,95.56
-2026-05-12,Client Master Data,95.3
+2026-05-11,Positions,95.86
+2026-05-11,Trades,95.46
+2026-05-11,Share Prices,95.66
+2026-05-11,Performance Returns,95.36
+2026-05-12,Client Master Data,95.7
 2026-05-12,Securities Reference Data,93.6
-2026-05-12,Positions,95.4
-2026-05-12,Trades,95.9
-2026-05-12,Share Prices,95.9
-2026-05-12,Performance Returns,95.7
-2026-05-13,Client Master Data,95.51
+2026-05-12,Positions,96.0
+2026-05-12,Trades,95.6
+2026-05-12,Share Prices,95.8
+2026-05-12,Performance Returns,95.5
+2026-05-13,Client Master Data,95.91
 2026-05-13,Securities Reference Data,93.81
-2026-05-13,Positions,95.61
-2026-05-13,Trades,96.11
-2026-05-13,Share Prices,96.11
-2026-05-13,Performance Returns,95.91
-2026-05-14,Client Master Data,95.79
+2026-05-13,Positions,96.21
+2026-05-13,Trades,95.81
+2026-05-13,Share Prices,96.01
+2026-05-13,Performance Returns,95.71
+2026-05-14,Client Master Data,96.19
 2026-05-14,Securities Reference Data,94.09
-2026-05-14,Positions,95.89
-2026-05-14,Trades,96.39
-2026-05-14,Share Prices,96.39
-2026-05-14,Performance Returns,96.19
-2026-05-15,Client Master Data,96.11
+2026-05-14,Positions,96.49
+2026-05-14,Trades,96.09
+2026-05-14,Share Prices,96.29
+2026-05-14,Performance Returns,95.99
+2026-05-15,Client Master Data,96.51
 2026-05-15,Securities Reference Data,94.41
-2026-05-15,Positions,96.21
-2026-05-15,Trades,96.71
-2026-05-15,Share Prices,96.71
-2026-05-15,Performance Returns,96.51
-2026-05-16,Client Master Data,96.45
+2026-05-15,Positions,96.81
+2026-05-15,Trades,96.41
+2026-05-15,Share Prices,96.61
+2026-05-15,Performance Returns,96.31
+2026-05-16,Client Master Data,96.85
 2026-05-16,Securities Reference Data,94.75
-2026-05-16,Positions,96.55
-2026-05-16,Trades,97.05
-2026-05-16,Share Prices,97.05
-2026-05-16,Performance Returns,96.85
-2026-05-17,Client Master Data,96.8
+2026-05-16,Positions,97.15
+2026-05-16,Trades,96.75
+2026-05-16,Share Prices,96.95
+2026-05-16,Performance Returns,96.65
+2026-05-17,Client Master Data,97.2
 2026-05-17,Securities Reference Data,95.1
-2026-05-17,Positions,96.9
-2026-05-17,Trades,97.4
-2026-05-17,Share Prices,97.4
-2026-05-17,Performance Returns,97.2
-2026-05-18,Client Master Data,97.13
+2026-05-17,Positions,97.5
+2026-05-17,Trades,97.1
+2026-05-17,Share Prices,97.3
+2026-05-17,Performance Returns,97.0
+2026-05-18,Client Master Data,97.53
 2026-05-18,Securities Reference Data,95.43
-2026-05-18,Positions,97.23
-2026-05-18,Trades,97.73
-2026-05-18,Share Prices,97.73
-2026-05-18,Performance Returns,97.53
-2026-05-19,Client Master Data,97.42
+2026-05-18,Positions,97.83
+2026-05-18,Trades,97.43
+2026-05-18,Share Prices,97.63
+2026-05-18,Performance Returns,97.33
+2026-05-19,Client Master Data,97.82
 2026-05-19,Securities Reference Data,95.72
-2026-05-19,Positions,97.52
-2026-05-19,Trades,98.02
-2026-05-19,Share Prices,98.02
-2026-05-19,Performance Returns,97.82
-2026-05-20,Client Master Data,97.65
+2026-05-19,Positions,98.12
+2026-05-19,Trades,97.72
+2026-05-19,Share Prices,97.92
+2026-05-19,Performance Returns,97.62
+2026-05-20,Client Master Data,98.05
 2026-05-20,Securities Reference Data,95.95
-2026-05-20,Positions,97.75
-2026-05-20,Trades,98.25
-2026-05-20,Share Prices,98.25
-2026-05-20,Performance Returns,98.05
+2026-05-20,Positions,98.35
+2026-05-20,Trades,97.95
+2026-05-20,Share Prices,98.15
+2026-05-20,Performance Returns,97.85

@@ -1,10 +1,10 @@
 # Investment Data Health Dashboard
 
-Python | SQL | Pandas | Streamlit | Plotly | Data Quality | Investment Operations
+Python | SQL | Pandas | SQLite | Next.js | React | TypeScript | Data Quality | Investment Operations
 
 ## Resume Summary
 
-- Built an investment data health dashboard tracking completeness, freshness, validity, reconciliation breaks, and exception backlog across clients, securities, positions, trades, prices, and performance data.
+- Built a Next.js investment data health dashboard tracking completeness, freshness, validity, reconciliation breaks, and exception backlog across clients, securities, positions, trades, prices, and performance data.
 - Designed RAG-based KPI thresholds with regional drill-downs, owner mapping, SLA tracking, and clear data-quality definitions to support operational monitoring and escalation.
 - Automated Python and SQL validation checks with refresh logs, exception summaries, and documented controls to reduce manual review effort and improve data governance readiness.
 
@@ -45,8 +45,8 @@ The project should model six investment data domains:
 - Pandas and NumPy for validation logic
 - SQLite for local demo storage
 - SQLAlchemy for database access
-- Streamlit for the dashboard
-- Plotly for charts
+- Next.js, React, and TypeScript for the dashboard
+- Responsive SVG/CSS visuals and drill-down tables
 - Faker for synthetic data generation
 - Pytest for validation tests
 - Ruff or Black for formatting
@@ -64,7 +64,7 @@ Optional upgrades:
 investment-data-health-dashboard/
 ├── README.md
 ├── requirements.txt
-├── app.py
+├── package.json
 ├── data/
 │   ├── raw/
 │   │   ├── clients.csv
@@ -97,7 +97,16 @@ investment-data-health-dashboard/
 │   ├── quality_checks.py
 │   ├── reconciliation.py
 │   ├── kpi_engine.py
-│   └── dashboard_data.py
+│   ├── dashboard_data.py
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   └── globals.css
+│   ├── components/
+│   │   └── dashboard.tsx
+│   └── lib/
+│       ├── data.ts
+│       └── types.ts
 ├── tests/
 │   ├── test_quality_checks.py
 │   ├── test_reconciliation.py
@@ -249,7 +258,7 @@ The dashboard must be visually strong enough to display in an interview or resum
 - Compact executive KPI cards
 - Clear filters and drill-downs
 - No cluttered charts
-- Use Plotly for interactive charts
+- Use interactive React dashboard controls and charts
 
 ### Required Pages
 
@@ -348,7 +357,7 @@ flowchart LR
     B --> C["SQLite Staging Tables"]
     C --> D["Python Data Quality Engine"]
     D --> E["KPI Snapshot Tables"]
-    E --> F["Streamlit Dashboard"]
+    E --> F["Next.js React Dashboard"]
     D --> G["Exception Backlog"]
     G --> F
 ```
@@ -382,11 +391,11 @@ Create the following documentation files:
 - Implement Python checks for completeness, validity, freshness, uniqueness, reconciliation, and SLA breaches.
 - Save outputs to `data_quality_results` and `exception_backlog`.
 
-### Phase 4: Dashboard
+### Phase 4: React Dashboard
 
-- Build Streamlit pages with sidebar navigation.
+- Build a Next.js dashboard with sidebar navigation.
 - Add filters for region, domain, owner, severity, and date range.
-- Use Plotly charts and metric cards.
+- Use responsive React charts, metric cards, tables, and drill-down views.
 - Make the app visually polished and easy to present.
 
 ### Phase 5: Tests and CI
@@ -400,8 +409,8 @@ Create the following documentation files:
 - `python src/generate_synthetic_data.py` creates all raw datasets.
 - `python src/load_database.py` builds the SQLite database.
 - `python src/quality_checks.py` produces quality results and exception backlog.
-- `streamlit run app.py` launches a polished multi-page dashboard.
-- Dashboard contains working filters and interactive Plotly visuals.
+- `npm run dev` launches a polished Next.js dashboard.
+- Dashboard contains working filters, interactive React controls, charts, and drill-down tables.
 - README, data dictionary, lineage, SOP, KPI definitions, and runbook are complete.
 - Tests pass with `pytest`.
 
@@ -418,12 +427,31 @@ Create the following documentation files:
 
 ## Suggested Demo Script
 
-1. Open the dashboard and show the executive health score.
-2. Filter to one region and explain how RAG thresholds highlight risk.
-3. Drill into Securities Reference Data and show missing ISIN or stale reference data issues.
-4. Open Exception Backlog and explain SLA breach prioritization.
-5. Show Reconciliation Monitor and explain position-to-price tolerance checks.
-6. Open the documentation folder and show the data dictionary, lineage, and SOP controls.
+1. Run `npm run dev` and open `http://127.0.0.1:3000`.
+2. Show the executive health score.
+3. Filter to one region and explain how RAG thresholds highlight risk.
+4. Drill into Securities Reference Data and show missing ISIN or stale reference data issues.
+5. Open Exception Backlog and explain SLA breach prioritization.
+6. Show Reconciliation Monitor and explain position-to-price tolerance checks.
+7. Open the documentation folder and show the data dictionary, lineage, and SOP controls.
+
+## Running Locally
+
+```bash
+python3 -m pip install -r requirements.txt
+npm install
+npm run prepare:data
+npm run dev
+```
+
+Open `http://127.0.0.1:3000`.
+
+Validation:
+
+```bash
+pytest -q
+npm run build
+```
 
 ## Why This Project Fits Investment Data Management
 
