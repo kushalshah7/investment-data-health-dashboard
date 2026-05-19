@@ -1,0 +1,95 @@
+exception_id,domain,issue_type,severity,status,owner,region,source_system,opened_at,age_days,sla_days,root_cause,recommended_action
+EX00001,Client Master Data,Completeness,High,Resolved,Client Data Ops,Americas,Aladdin,2026-05-19 08:30:00,1,10,Late source delivery,Escalate owner and rerun control
+EX00002,Client Master Data,Freshness,Medium,Open,Client Data Ops,Americas,SimCorp,2026-05-12 08:30:00,8,15,Missing upstream mapping,Repair mapping and reload
+EX00003,Client Master Data,Freshness,Medium,Open,Client Data Ops,Americas,Bloomberg,2026-05-05 08:30:00,15,15,Manual override,Validate override evidence
+EX00004,Client Master Data,Freshness,Medium,In Progress,Client Data Ops,Americas,Markit,2026-04-28 08:30:00,22,15,Vendor file defect,Request vendor correction
+EX00005,Client Master Data,Freshness,Medium,Open,Client Data Ops,Americas,Internal ETL,2026-04-21 08:30:00,29,15,Reference data gap,Complete reference enrichment
+EX00006,Securities Reference Data,Completeness,Critical,Resolved,Reference Data,Americas,Aladdin,2026-04-14 08:30:00,36,5,Late source delivery,Escalate owner and rerun control
+EX00007,Securities Reference Data,Validity,High,In Progress,Reference Data,Americas,SimCorp,2026-04-07 08:30:00,43,10,Missing upstream mapping,Repair mapping and reload
+EX00008,Securities Reference Data,Duplicate,High,Open,Reference Data,Americas,Bloomberg,2026-05-14 08:30:00,6,10,Manual override,Validate override evidence
+EX00009,Positions,Referential integrity,Critical,Open,Portfolio Ops,Americas,Markit,2026-05-07 08:30:00,13,5,Vendor file defect,Request vendor correction
+EX00010,Positions,Validity,High,In Progress,Portfolio Ops,Americas,Internal ETL,2026-04-30 08:30:00,20,10,Reference data gap,Complete reference enrichment
+EX00011,Trades,Timeliness,High,Resolved,Trade Support,Americas,Aladdin,2026-04-23 08:30:00,27,10,Late source delivery,Escalate owner and rerun control
+EX00012,Trades,Timeliness,High,Open,Trade Support,Americas,SimCorp,2026-04-16 08:30:00,34,10,Missing upstream mapping,Repair mapping and reload
+EX00013,Trades,Timeliness,High,In Progress,Trade Support,Americas,Bloomberg,2026-04-09 08:30:00,41,10,Manual override,Validate override evidence
+EX00014,Trades,Timeliness,High,Open,Trade Support,Americas,Markit,2026-05-16 08:30:00,4,10,Vendor file defect,Request vendor correction
+EX00015,Trades,Timeliness,High,Open,Trade Support,Americas,Internal ETL,2026-05-09 08:30:00,11,10,Reference data gap,Complete reference enrichment
+EX00016,Trades,Duplicate,Medium,Resolved,Trade Support,Americas,Aladdin,2026-05-02 08:30:00,18,15,Late source delivery,Escalate owner and rerun control
+EX00017,Share Prices,Freshness,Critical,Open,Market Data,Americas,SimCorp,2026-04-25 08:30:00,25,5,Missing upstream mapping,Repair mapping and reload
+EX00018,Share Prices,Freshness,Critical,Open,Market Data,Americas,Bloomberg,2026-04-18 08:30:00,32,5,Manual override,Validate override evidence
+EX00019,Share Prices,Freshness,Critical,In Progress,Market Data,Americas,Markit,2026-04-11 08:30:00,39,5,Vendor file defect,Request vendor correction
+EX00020,Share Prices,Freshness,Critical,Open,Market Data,Americas,Internal ETL,2026-05-18 08:30:00,2,5,Reference data gap,Complete reference enrichment
+EX00021,Share Prices,Freshness,Critical,Resolved,Market Data,Americas,Aladdin,2026-05-11 08:30:00,9,5,Late source delivery,Escalate owner and rerun control
+EX00022,Share Prices,Validity,Critical,In Progress,Market Data,Americas,SimCorp,2026-05-04 08:30:00,16,5,Missing upstream mapping,Repair mapping and reload
+EX00023,Performance Returns,Validity,High,Open,Performance Ops,Americas,Bloomberg,2026-04-27 08:30:00,23,10,Manual override,Validate override evidence
+EX00024,Client Master Data,Completeness,High,Open,Client Data Ops,EMEA,Markit,2026-04-20 08:30:00,30,10,Vendor file defect,Request vendor correction
+EX00025,Client Master Data,Freshness,Medium,In Progress,Client Data Ops,EMEA,Internal ETL,2026-04-13 08:30:00,37,15,Reference data gap,Complete reference enrichment
+EX00026,Client Master Data,Freshness,Medium,Resolved,Client Data Ops,EMEA,Aladdin,2026-04-06 08:30:00,44,15,Late source delivery,Escalate owner and rerun control
+EX00027,Client Master Data,Freshness,Medium,Open,Client Data Ops,EMEA,SimCorp,2026-05-13 08:30:00,7,15,Missing upstream mapping,Repair mapping and reload
+EX00028,Securities Reference Data,Completeness,Critical,In Progress,Reference Data,EMEA,Bloomberg,2026-05-06 08:30:00,14,5,Manual override,Validate override evidence
+EX00029,Securities Reference Data,Validity,High,Open,Reference Data,EMEA,Markit,2026-04-29 08:30:00,21,10,Vendor file defect,Request vendor correction
+EX00030,Securities Reference Data,Duplicate,High,Open,Reference Data,EMEA,Internal ETL,2026-04-22 08:30:00,28,10,Reference data gap,Complete reference enrichment
+EX00031,Positions,Referential integrity,Critical,Resolved,Portfolio Ops,EMEA,Aladdin,2026-04-15 08:30:00,35,5,Late source delivery,Escalate owner and rerun control
+EX00032,Positions,Validity,High,Open,Portfolio Ops,EMEA,SimCorp,2026-04-08 08:30:00,42,10,Missing upstream mapping,Repair mapping and reload
+EX00033,Trades,Timeliness,High,Open,Trade Support,EMEA,Bloomberg,2026-05-15 08:30:00,5,10,Manual override,Validate override evidence
+EX00034,Trades,Timeliness,High,In Progress,Trade Support,EMEA,Markit,2026-05-08 08:30:00,12,10,Vendor file defect,Request vendor correction
+EX00035,Trades,Timeliness,High,Open,Trade Support,EMEA,Internal ETL,2026-05-01 08:30:00,19,10,Reference data gap,Complete reference enrichment
+EX00036,Trades,Timeliness,High,Resolved,Trade Support,EMEA,Aladdin,2026-04-24 08:30:00,26,10,Late source delivery,Escalate owner and rerun control
+EX00037,Trades,Timeliness,High,In Progress,Trade Support,EMEA,SimCorp,2026-04-17 08:30:00,33,10,Missing upstream mapping,Repair mapping and reload
+EX00038,Trades,Duplicate,Medium,Open,Trade Support,EMEA,Bloomberg,2026-04-10 08:30:00,40,15,Manual override,Validate override evidence
+EX00039,Share Prices,Freshness,Critical,Open,Market Data,EMEA,Markit,2026-05-17 08:30:00,3,5,Vendor file defect,Request vendor correction
+EX00040,Share Prices,Freshness,Critical,In Progress,Market Data,EMEA,Internal ETL,2026-05-10 08:30:00,10,5,Reference data gap,Complete reference enrichment
+EX00041,Share Prices,Freshness,Critical,Resolved,Market Data,EMEA,Aladdin,2026-05-03 08:30:00,17,5,Late source delivery,Escalate owner and rerun control
+EX00042,Share Prices,Freshness,Critical,Open,Market Data,EMEA,SimCorp,2026-04-26 08:30:00,24,5,Missing upstream mapping,Repair mapping and reload
+EX00043,Share Prices,Freshness,Critical,In Progress,Market Data,EMEA,Bloomberg,2026-04-19 08:30:00,31,5,Manual override,Validate override evidence
+EX00044,Share Prices,Freshness,Critical,Open,Market Data,EMEA,Markit,2026-04-12 08:30:00,38,5,Vendor file defect,Request vendor correction
+EX00045,Share Prices,Validity,Critical,Open,Market Data,EMEA,Internal ETL,2026-05-19 08:30:00,1,5,Reference data gap,Complete reference enrichment
+EX00046,Performance Returns,Validity,High,Resolved,Performance Ops,EMEA,Aladdin,2026-05-12 08:30:00,8,10,Late source delivery,Escalate owner and rerun control
+EX00047,Client Master Data,Completeness,High,Open,Client Data Ops,APAC,SimCorp,2026-05-05 08:30:00,15,10,Missing upstream mapping,Repair mapping and reload
+EX00048,Client Master Data,Freshness,Medium,Open,Client Data Ops,APAC,Bloomberg,2026-04-28 08:30:00,22,15,Manual override,Validate override evidence
+EX00049,Client Master Data,Freshness,Medium,In Progress,Client Data Ops,APAC,Markit,2026-04-21 08:30:00,29,15,Vendor file defect,Request vendor correction
+EX00050,Client Master Data,Freshness,Medium,Open,Client Data Ops,APAC,Internal ETL,2026-04-14 08:30:00,36,15,Reference data gap,Complete reference enrichment
+EX00051,Securities Reference Data,Completeness,Critical,Resolved,Reference Data,APAC,Aladdin,2026-04-07 08:30:00,43,5,Late source delivery,Escalate owner and rerun control
+EX00052,Securities Reference Data,Validity,High,In Progress,Reference Data,APAC,SimCorp,2026-05-14 08:30:00,6,10,Missing upstream mapping,Repair mapping and reload
+EX00053,Securities Reference Data,Duplicate,High,Open,Reference Data,APAC,Bloomberg,2026-05-07 08:30:00,13,10,Manual override,Validate override evidence
+EX00054,Positions,Referential integrity,Critical,Open,Portfolio Ops,APAC,Markit,2026-04-30 08:30:00,20,5,Vendor file defect,Request vendor correction
+EX00055,Positions,Validity,High,In Progress,Portfolio Ops,APAC,Internal ETL,2026-04-23 08:30:00,27,10,Reference data gap,Complete reference enrichment
+EX00056,Trades,Timeliness,High,Resolved,Trade Support,APAC,Aladdin,2026-04-16 08:30:00,34,10,Late source delivery,Escalate owner and rerun control
+EX00057,Trades,Timeliness,High,Open,Trade Support,APAC,SimCorp,2026-04-09 08:30:00,41,10,Missing upstream mapping,Repair mapping and reload
+EX00058,Trades,Timeliness,High,In Progress,Trade Support,APAC,Bloomberg,2026-05-16 08:30:00,4,10,Manual override,Validate override evidence
+EX00059,Trades,Timeliness,High,Open,Trade Support,APAC,Markit,2026-05-09 08:30:00,11,10,Vendor file defect,Request vendor correction
+EX00060,Trades,Timeliness,High,Open,Trade Support,APAC,Internal ETL,2026-05-02 08:30:00,18,10,Reference data gap,Complete reference enrichment
+EX00061,Trades,Duplicate,Medium,Resolved,Trade Support,APAC,Aladdin,2026-04-25 08:30:00,25,15,Late source delivery,Escalate owner and rerun control
+EX00062,Share Prices,Freshness,Critical,Open,Market Data,APAC,SimCorp,2026-04-18 08:30:00,32,5,Missing upstream mapping,Repair mapping and reload
+EX00063,Share Prices,Freshness,Critical,Open,Market Data,APAC,Bloomberg,2026-04-11 08:30:00,39,5,Manual override,Validate override evidence
+EX00064,Share Prices,Freshness,Critical,In Progress,Market Data,APAC,Markit,2026-05-18 08:30:00,2,5,Vendor file defect,Request vendor correction
+EX00065,Share Prices,Freshness,Critical,Open,Market Data,APAC,Internal ETL,2026-05-11 08:30:00,9,5,Reference data gap,Complete reference enrichment
+EX00066,Share Prices,Freshness,Critical,Resolved,Market Data,APAC,Aladdin,2026-05-04 08:30:00,16,5,Late source delivery,Escalate owner and rerun control
+EX00067,Share Prices,Freshness,Critical,In Progress,Market Data,APAC,SimCorp,2026-04-27 08:30:00,23,5,Missing upstream mapping,Repair mapping and reload
+EX00068,Share Prices,Validity,Critical,Open,Market Data,APAC,Bloomberg,2026-04-20 08:30:00,30,5,Manual override,Validate override evidence
+EX00069,Performance Returns,Validity,High,Open,Performance Ops,APAC,Markit,2026-04-13 08:30:00,37,10,Vendor file defect,Request vendor correction
+EX00070,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,Americas,Internal ETL,2026-04-06 08:30:00,44,5,Reference data gap,Complete reference enrichment
+EX00071,Positions,Reconciliation,Critical,Resolved,Portfolio Ops,Americas,Aladdin,2026-05-13 08:30:00,7,5,Late source delivery,Escalate owner and rerun control
+EX00072,Positions,Reconciliation,Critical,Open,Portfolio Ops,Americas,SimCorp,2026-05-06 08:30:00,14,5,Missing upstream mapping,Repair mapping and reload
+EX00073,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,Americas,Bloomberg,2026-04-29 08:30:00,21,5,Manual override,Validate override evidence
+EX00074,Positions,Reconciliation,Critical,Open,Portfolio Ops,Americas,Markit,2026-04-22 08:30:00,28,5,Vendor file defect,Request vendor correction
+EX00075,Positions,Reconciliation,Critical,Open,Portfolio Ops,Americas,Internal ETL,2026-04-15 08:30:00,35,5,Reference data gap,Complete reference enrichment
+EX00076,Positions,Reconciliation,Critical,Resolved,Portfolio Ops,Americas,Aladdin,2026-04-08 08:30:00,42,5,Late source delivery,Escalate owner and rerun control
+EX00077,Positions,Reconciliation,Critical,Open,Portfolio Ops,Americas,SimCorp,2026-05-15 08:30:00,5,5,Missing upstream mapping,Repair mapping and reload
+EX00078,Positions,Reconciliation,Critical,Open,Portfolio Ops,Americas,Bloomberg,2026-05-08 08:30:00,12,5,Manual override,Validate override evidence
+EX00079,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,EMEA,Markit,2026-05-01 08:30:00,19,5,Vendor file defect,Request vendor correction
+EX00080,Positions,Reconciliation,Critical,Open,Portfolio Ops,EMEA,Internal ETL,2026-04-24 08:30:00,26,5,Reference data gap,Complete reference enrichment
+EX00081,Positions,Reconciliation,Critical,Resolved,Portfolio Ops,EMEA,Aladdin,2026-04-17 08:30:00,33,5,Late source delivery,Escalate owner and rerun control
+EX00082,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,EMEA,SimCorp,2026-04-10 08:30:00,40,5,Missing upstream mapping,Repair mapping and reload
+EX00083,Positions,Reconciliation,Critical,Open,Portfolio Ops,EMEA,Bloomberg,2026-05-17 08:30:00,3,5,Manual override,Validate override evidence
+EX00084,Positions,Reconciliation,Critical,Open,Portfolio Ops,EMEA,Markit,2026-05-10 08:30:00,10,5,Vendor file defect,Request vendor correction
+EX00085,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,EMEA,Internal ETL,2026-05-03 08:30:00,17,5,Reference data gap,Complete reference enrichment
+EX00086,Positions,Reconciliation,Critical,Resolved,Portfolio Ops,EMEA,Aladdin,2026-04-26 08:30:00,24,5,Late source delivery,Escalate owner and rerun control
+EX00087,Positions,Reconciliation,Critical,Open,Portfolio Ops,APAC,SimCorp,2026-04-19 08:30:00,31,5,Missing upstream mapping,Repair mapping and reload
+EX00088,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,APAC,Bloomberg,2026-04-12 08:30:00,38,5,Manual override,Validate override evidence
+EX00089,Positions,Reconciliation,Critical,Open,Portfolio Ops,APAC,Markit,2026-05-19 08:30:00,1,5,Vendor file defect,Request vendor correction
+EX00090,Positions,Reconciliation,Critical,Open,Portfolio Ops,APAC,Internal ETL,2026-05-12 08:30:00,8,5,Reference data gap,Complete reference enrichment
+EX00091,Positions,Reconciliation,Critical,Resolved,Portfolio Ops,APAC,Aladdin,2026-05-05 08:30:00,15,5,Late source delivery,Escalate owner and rerun control
+EX00092,Positions,Reconciliation,Critical,Open,Portfolio Ops,APAC,SimCorp,2026-04-28 08:30:00,22,5,Missing upstream mapping,Repair mapping and reload
+EX00093,Positions,Reconciliation,Critical,Open,Portfolio Ops,APAC,Bloomberg,2026-04-21 08:30:00,29,5,Manual override,Validate override evidence
+EX00094,Positions,Reconciliation,Critical,In Progress,Portfolio Ops,APAC,Markit,2026-04-14 08:30:00,36,5,Vendor file defect,Request vendor correction

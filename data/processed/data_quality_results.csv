@@ -1,0 +1,40 @@
+check_id,domain,check_name,severity,rag_status,records_checked,records_failed,failure_rate,owner,region,run_timestamp
+CLI-80078,Client Master Data,Completeness - required client fields,High,Red,59,4,6.78,Client Data Ops,Americas,2026-05-20 08:30:00
+CLI-41407,Client Master Data,Freshness - client master updated within 14 days,Medium,Red,59,15,25.42,Client Data Ops,Americas,2026-05-20 08:30:00
+SEC-38719,Securities Reference Data,Completeness - ISIN and currency populated,Critical,Amber,141,5,3.55,Reference Data,Americas,2026-05-20 08:30:00
+SEC-37833,Securities Reference Data,Validity - ISO currency whitelist,High,Amber,141,3,2.13,Reference Data,Americas,2026-05-20 08:30:00
+SEC-95730,Securities Reference Data,Duplicate - ISIN uniqueness,High,Red,141,7,4.96,Reference Data,Americas,2026-05-20 08:30:00
+POS-31558,Positions,Referential integrity - valid client and security,Critical,Green,797,4,0.5,Portfolio Ops,Americas,2026-05-20 08:30:00
+POS-98278,Positions,Validity - positive quantity,High,Green,797,7,0.88,Portfolio Ops,Americas,2026-05-20 08:30:00
+TRA-20629,Trades,Timeliness - settlement within T+3,High,Red,470,188,40.0,Trade Support,Americas,2026-05-20 08:30:00
+TRA-51572,Trades,Duplicate - trade id uniqueness,Medium,Green,470,2,0.43,Trade Support,Americas,2026-05-20 08:30:00
+SHA-64430,Share Prices,Freshness - latest price within 2 days,Critical,Red,280,103,36.79,Market Data,Americas,2026-05-20 08:30:00
+SHA-69858,Share Prices,Validity - positive close price,Critical,Green,280,3,1.07,Market Data,Americas,2026-05-20 08:30:00
+PER-32026,Performance Returns,Validity - daily return within +/- 25%,High,Green,295,3,1.02,Performance Ops,Americas,2026-05-20 08:30:00
+CLI-55821,Client Master Data,Completeness - required client fields,High,Amber,69,2,2.9,Client Data Ops,EMEA,2026-05-20 08:30:00
+CLI-77641,Client Master Data,Freshness - client master updated within 14 days,Medium,Red,69,16,23.19,Client Data Ops,EMEA,2026-05-20 08:30:00
+SEC-12201,Securities Reference Data,Completeness - ISIN and currency populated,Critical,Amber,141,7,4.96,Reference Data,EMEA,2026-05-20 08:30:00
+SEC-62090,Securities Reference Data,Validity - ISO currency whitelist,High,Green,141,1,0.71,Reference Data,EMEA,2026-05-20 08:30:00
+SEC-19987,Securities Reference Data,Duplicate - ISIN uniqueness,High,Red,141,9,6.38,Reference Data,EMEA,2026-05-20 08:30:00
+POS-07301,Positions,Referential integrity - valid client and security,Critical,Green,893,6,0.67,Portfolio Ops,EMEA,2026-05-20 08:30:00
+POS-22535,Positions,Validity - positive quantity,High,Green,893,5,0.56,Portfolio Ops,EMEA,2026-05-20 08:30:00
+TRA-11939,Trades,Timeliness - settlement within T+3,High,Red,584,238,40.75,Trade Support,EMEA,2026-05-20 08:30:00
+TRA-75787,Trades,Duplicate - trade id uniqueness,Medium,Amber,584,6,1.03,Trade Support,EMEA,2026-05-20 08:30:00
+SHA-68138,Share Prices,Freshness - latest price within 2 days,Critical,Red,290,127,43.79,Market Data,EMEA,2026-05-20 08:30:00
+SHA-02426,Share Prices,Validity - positive close price,Critical,Green,290,3,1.03,Market Data,EMEA,2026-05-20 08:30:00
+PER-56283,Performance Returns,Validity - daily return within +/- 25%,High,Green,343,2,0.58,Performance Ops,EMEA,2026-05-20 08:30:00
+CLI-08043,Client Master Data,Completeness - required client fields,High,Green,52,1,1.92,Client Data Ops,APAC,2026-05-20 08:30:00
+CLI-74581,Client Master Data,Freshness - client master updated within 14 days,Medium,Red,52,12,23.08,Client Data Ops,APAC,2026-05-20 08:30:00
+SEC-40021,Securities Reference Data,Completeness - ISIN and currency populated,Critical,Amber,141,6,4.26,Reference Data,APAC,2026-05-20 08:30:00
+SEC-46957,Securities Reference Data,Validity - ISO currency whitelist,High,Green,141,1,0.71,Reference Data,APAC,2026-05-20 08:30:00
+SEC-00363,Securities Reference Data,Duplicate - ISIN uniqueness,High,Red,141,8,5.67,Reference Data,APAC,2026-05-20 08:30:00
+POS-92093,Positions,Referential integrity - valid client and security,Critical,Green,710,6,0.85,Portfolio Ops,APAC,2026-05-20 08:30:00
+POS-29687,Positions,Validity - positive quantity,High,Green,710,6,0.85,Portfolio Ops,APAC,2026-05-20 08:30:00
+TRA-64161,Trades,Timeliness - settlement within T+3,High,Red,401,159,39.65,Trade Support,APAC,2026-05-20 08:30:00
+TRA-23607,Trades,Duplicate - trade id uniqueness,Medium,Green,401,2,0.5,Trade Support,APAC,2026-05-20 08:30:00
+SHA-63128,Share Prices,Freshness - latest price within 2 days,Critical,Red,930,391,42.04,Market Data,APAC,2026-05-20 08:30:00
+SHA-96968,Share Prices,Validity - positive close price,Critical,Green,930,10,1.08,Market Data,APAC,2026-05-20 08:30:00
+PER-95939,Performance Returns,Validity - daily return within +/- 25%,High,Green,262,3,1.15,Performance Ops,APAC,2026-05-20 08:30:00
+POS-93719,Positions,Reconciliation - market value to latest price,Critical,Red,797,550,69.01,Portfolio Ops,Americas,2026-05-20 08:30:00
+POS-69462,Positions,Reconciliation - market value to latest price,Critical,Red,893,583,65.29,Portfolio Ops,EMEA,2026-05-20 08:30:00
+POS-61804,Positions,Reconciliation - market value to latest price,Critical,Red,710,467,65.77,Portfolio Ops,APAC,2026-05-20 08:30:00

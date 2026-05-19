@@ -1,0 +1,424 @@
+security_id,isin,ticker,security_name,asset_class,currency,exchange,issuer,reference_data_status,last_updated_at
+S00001,US0000000001,TK0001,Investment Security 0001,Fixed Income,XXX,TSE,Issuer 01,Rejected,2026-05-04
+S00002,US0000000002,TK0002,Investment Security 0002,ETF,JPY,XETRA,Issuer 02,Approved,2026-05-12
+S00003,US0000000003,TK0003,Investment Security 0003,Derivative,USD,NYSE,Issuer 03,Approved,2026-04-27
+S00004,US0000000004,TK0004,Investment Security 0004,Fixed Income,EUR,XETRA,Issuer 04,Approved,2026-05-17
+S00005,US0000000005,TK0005,Investment Security 0005,ETF,JPY,TSE,Issuer 05,Approved,2026-04-16
+S00006,US0000000006,TK0006,Investment Security 0006,Derivative,EUR,LSE,Issuer 06,Approved,2026-04-29
+S00007,US0000000007,TK0007,Investment Security 0007,Cash,USD,XETRA,Issuer 07,Under Review,2026-04-23
+S00008,US0000000008,TK0008,Investment Security 0008,Cash,INR,TSE,Issuer 08,Under Review,2026-05-04
+S00009,US0000000009,TK0009,Investment Security 0009,Fixed Income,SGD,XETRA,Issuer 09,Under Review,2026-05-18
+S00010,,TK0010,Investment Security 0010,Derivative,EUR,XETRA,Issuer 10,Approved,2026-05-05
+S00011,US0000000011,TK0011,Investment Security 0011,Derivative,EUR,LSE,Issuer 11,Rejected,2026-05-03
+S00012,US0000000012,TK0012,Investment Security 0012,Cash,JPY,XETRA,Issuer 12,Approved,2026-05-06
+S00013,US0000000013,TK0013,Investment Security 0013,Derivative,EUR,SGX,Issuer 13,Under Review,2026-05-12
+S00014,US0000000014,TK0014,Investment Security 0014,Fixed Income,JPY,TSE,Issuer 14,Under Review,2026-05-13
+S00015,US0000000015,TK0015,Investment Security 0015,Derivative,EUR,XETRA,Issuer 15,Approved,2026-05-17
+S00016,US0000000016,TK0016,Investment Security 0016,Equity,EUR,XETRA,Issuer 16,Under Review,2026-05-03
+S00017,US0000000017,TK0017,Investment Security 0017,Fixed Income,SGD,NSE,Issuer 17,Under Review,2026-05-14
+S00018,US0000000018,TK0018,Investment Security 0018,ETF,INR,XETRA,Issuer 18,Approved,2026-04-29
+S00019,US0000000019,TK0019,Investment Security 0019,Derivative,EUR,NSE,Issuer 19,Approved,2026-05-12
+S00020,US0000000020,TK0020,Investment Security 0020,Equity,GBP,SGX,Issuer 20,Under Review,2026-05-05
+S00021,US0000000021,TK0021,Investment Security 0021,Derivative,INR,XETRA,Issuer 21,Approved,2026-04-17
+S00022,US0000000022,TK0022,Investment Security 0022,Equity,USD,TSE,Issuer 22,Rejected,2026-05-02
+S00023,US0000000023,TK0023,Investment Security 0023,Fixed Income,SGD,LSE,Issuer 23,Approved,2026-04-24
+S00024,,TK0024,Investment Security 0024,Equity,GBP,XETRA,Issuer 24,Approved,2026-04-27
+S00025,US0000000025,TK0025,Investment Security 0025,Equity,SGD,TSE,Issuer 25,Approved,2026-04-21
+S00026,US0000000026,TK0026,Investment Security 0026,Fixed Income,JPY,TSE,Issuer 26,Rejected,2026-05-19
+S00027,US0000000027,TK0027,Investment Security 0027,Cash,USD,XETRA,Issuer 27,Approved,2026-04-26
+S00028,US0000000028,TK0028,Investment Security 0028,ETF,JPY,SGX,Issuer 28,Approved,2026-05-12
+S00029,US0000000029,TK0029,Investment Security 0029,Derivative,INR,TSE,Issuer 29,Approved,2026-05-09
+S00030,US0000000030,TK0030,Investment Security 0030,Fixed Income,SGD,NSE,Issuer 30,Rejected,2026-04-19
+S00031,US0000000031,TK0031,Investment Security 0031,Fixed Income,INR,SGX,Issuer 31,Approved,2026-05-07
+S00032,US0000000032,TK0032,Investment Security 0032,Cash,EUR,TSE,Issuer 32,Approved,2026-05-02
+S00033,US0000000033,TK0033,Investment Security 0033,Derivative,JPY,NSE,Issuer 33,Approved,2026-05-05
+S00034,US0000000034,TK0034,Investment Security 0034,ETF,EUR,LSE,Issuer 34,Under Review,2026-05-17
+S00035,US0000000035,TK0035,Investment Security 0035,Fixed Income,GBP,NSE,Issuer 35,Approved,2026-05-10
+S00036,US0000000036,TK0036,Investment Security 0036,Cash,INR,SGX,Issuer 36,Rejected,2026-05-15
+S00037,US0000000037,TK0037,Investment Security 0037,ETF,EUR,LSE,Issuer 37,Rejected,2026-05-06
+S00038,US0000000038,TK0038,Investment Security 0038,Equity,SGD,SGX,Issuer 38,Approved,2026-05-20
+S00039,US0000000039,TK0039,Investment Security 0039,Cash,USD,SGX,Issuer 39,Rejected,2026-04-24
+S00040,US0000000040,TK0040,Investment Security 0040,ETF,GBP,SGX,Issuer 40,Approved,2026-05-02
+S00041,US0000000041,TK0041,Investment Security 0041,ETF,USD,LSE,Issuer 41,Approved,2026-05-18
+S00042,US0000000042,TK0042,Investment Security 0042,Fixed Income,JPY,XETRA,Issuer 42,Rejected,2026-04-16
+S00043,US0000000043,TK0043,Investment Security 0043,Fixed Income,INR,XETRA,Issuer 43,Under Review,2026-05-11
+S00044,US0000000044,TK0044,Investment Security 0044,Derivative,USD,SGX,Issuer 44,Approved,2026-05-08
+S00045,US0000000045,TK0045,Investment Security 0045,Fixed Income,USD,NSE,Issuer 45,Rejected,2026-05-04
+S00046,US0000000046,TK0046,Investment Security 0046,ETF,JPY,TSE,Issuer 46,Rejected,2026-05-02
+S00047,US0000000047,TK0047,Investment Security 0047,Equity,EUR,SGX,Issuer 47,Approved,2026-04-27
+S00048,US0000000048,TK0048,Investment Security 0048,Cash,SGD,SGX,Issuer 48,Approved,2026-05-02
+S00049,US0000000049,TK0049,Investment Security 0049,Fixed Income,EUR,SGX,Issuer 49,Under Review,2026-04-28
+S00050,US0000000050,TK0050,Investment Security 0050,Derivative,INR,NYSE,Issuer 50,Under Review,2026-05-10
+S00051,US0000000051,TK0051,Investment Security 0051,Fixed Income,USD,NYSE,Issuer 51,Approved,2026-04-25
+S00052,US0000000052,TK0052,Investment Security 0052,Equity,INR,NYSE,Issuer 52,Under Review,2026-04-21
+S00053,US0000000053,TK0053,Investment Security 0053,Equity,USD,SGX,Issuer 53,Under Review,2026-05-17
+S00054,US0000000054,TK0054,Investment Security 0054,Derivative,EUR,NSE,Issuer 54,Rejected,2026-05-16
+S00055,US0000000055,TK0055,Investment Security 0055,Equity,SGD,TSE,Issuer 55,Rejected,2026-05-14
+S00056,US0000000056,TK0056,Investment Security 0056,Derivative,SGD,NSE,Issuer 56,Rejected,2026-05-09
+S00057,US0000000057,TK0057,Investment Security 0057,ETF,GBP,NYSE,Issuer 57,Approved,2026-05-10
+S00058,US0000000058,TK0058,Investment Security 0058,ETF,SGD,SGX,Issuer 58,Approved,2026-04-23
+S00059,US0000000059,TK0059,Investment Security 0059,Fixed Income,EUR,NSE,Issuer 59,Rejected,2026-05-11
+S00060,US0000000060,TK0060,Investment Security 0060,Fixed Income,INR,LSE,Issuer 60,Rejected,2026-04-19
+S00061,US0000000061,TK0061,Investment Security 0061,Derivative,JPY,NYSE,Issuer 61,Under Review,2026-04-24
+S00062,US0000000062,TK0062,Investment Security 0062,Cash,SGD,NYSE,Issuer 62,Approved,2026-04-18
+S00063,US0000000063,TK0063,Investment Security 0063,Cash,USD,TSE,Issuer 63,Rejected,2026-04-16
+S00064,US0000000064,TK0064,Investment Security 0064,Derivative,INR,XETRA,Issuer 64,Approved,2026-05-18
+S00065,US0000000065,TK0065,Investment Security 0065,Fixed Income,EUR,LSE,Issuer 65,Under Review,2026-04-27
+S00066,US0000000066,TK0066,Investment Security 0066,Equity,GBP,TSE,Issuer 66,Approved,2026-04-20
+S00067,US0000000067,TK0067,Investment Security 0067,ETF,SGD,NSE,Issuer 67,Rejected,2026-05-19
+S00068,US0000000068,TK0068,Investment Security 0068,ETF,INR,TSE,Issuer 68,Under Review,2026-05-15
+S00069,US0000000069,TK0069,Investment Security 0069,ETF,SGD,LSE,Issuer 69,Approved,2026-05-10
+S00070,US0000000070,TK0070,Investment Security 0070,ETF,EUR,SGX,Issuer 70,Rejected,2026-05-13
+S00071,US0000000071,TK0071,Investment Security 0071,Equity,INR,TSE,Issuer 71,Under Review,2026-04-22
+S00072,US0000000072,TK0072,Investment Security 0072,Fixed Income,SGD,LSE,Issuer 72,Approved,2026-05-16
+S00073,US0000000073,TK0073,Investment Security 0073,Equity,USD,XETRA,Issuer 73,Approved,2026-04-18
+S00074,US0000000074,TK0074,Investment Security 0074,Cash,SGD,TSE,Issuer 74,Approved,2026-05-08
+S00075,US0000000075,TK0075,Investment Security 0075,Cash,EUR,SGX,Issuer 00,Under Review,2026-04-30
+S00076,US0000000076,TK0076,Investment Security 0076,Cash,GBP,SGX,Issuer 01,Approved,2026-05-06
+S00077,US0000000077,TK0077,Investment Security 0077,ETF,USD,LSE,Issuer 02,Under Review,2026-05-08
+S00078,US0000000078,TK0078,Investment Security 0078,Cash,SGD,XETRA,Issuer 03,Under Review,2026-04-20
+S00079,US0000000079,TK0079,Investment Security 0079,Cash,EUR,TSE,Issuer 04,Approved,2026-05-08
+S00080,US0000000080,TK0080,Investment Security 0080,Fixed Income,SGD,NSE,Issuer 05,Under Review,2026-04-16
+S00081,US0000000081,TK0081,Investment Security 0081,Equity,USD,NYSE,Issuer 06,Approved,2026-04-28
+S00082,US0000000082,TK0082,Investment Security 0082,Cash,USD,XETRA,Issuer 07,Rejected,2026-05-08
+S00083,US0000000083,TK0083,Investment Security 0083,ETF,USD,NSE,Issuer 08,Rejected,2026-04-20
+S00084,US0000000084,TK0084,Investment Security 0084,ETF,JPY,NYSE,Issuer 09,Approved,2026-05-11
+S00085,US0000000085,TK0085,Investment Security 0085,Cash,XXX,SGX,Issuer 10,Rejected,2026-05-09
+S00086,US0000000086,TK0086,Investment Security 0086,Cash,EUR,NSE,Issuer 11,Approved,2026-04-19
+S00087,US0000000087,TK0087,Investment Security 0087,Cash,USD,NYSE,Issuer 12,Under Review,2026-05-14
+S00088,US0000000088,TK0088,Investment Security 0088,Equity,EUR,NSE,Issuer 13,Approved,2026-04-20
+S00089,US0000000089,TK0089,Investment Security 0089,Equity,USD,SGX,Issuer 14,Approved,2026-05-20
+S00090,US0000000090,TK0090,Investment Security 0090,ETF,JPY,XETRA,Issuer 15,Approved,2026-05-20
+S00091,US0000000091,TK0091,Investment Security 0091,ETF,SGD,TSE,Issuer 16,Under Review,2026-05-16
+S00092,US0000000092,TK0092,Investment Security 0092,Fixed Income,GBP,LSE,Issuer 17,Under Review,2026-04-29
+S00093,US0000000093,TK0093,Investment Security 0093,Fixed Income,GBP,LSE,Issuer 18,Approved,2026-04-21
+S00094,US0000000094,TK0094,Investment Security 0094,ETF,INR,LSE,Issuer 19,Approved,2026-04-21
+S00095,US0000000095,TK0095,Investment Security 0095,Derivative,EUR,XETRA,Issuer 20,Under Review,2026-04-29
+S00096,,TK0096,Investment Security 0096,Derivative,EUR,XETRA,Issuer 21,Rejected,2026-04-28
+S00097,US0000000097,TK0097,Investment Security 0097,Equity,USD,LSE,Issuer 22,Under Review,2026-04-16
+S00098,US0000000098,TK0098,Investment Security 0098,Fixed Income,INR,LSE,Issuer 23,Approved,2026-04-17
+S00099,US0000000099,TK0099,Investment Security 0099,Fixed Income,JPY,SGX,Issuer 24,Under Review,2026-05-18
+S00100,US0000000100,TK0100,Investment Security 0100,Fixed Income,INR,SGX,Issuer 25,Approved,2026-05-01
+S00101,US0000000101,TK0101,Investment Security 0101,Cash,JPY,NYSE,Issuer 26,Approved,2026-05-08
+S00102,US0000000102,TK0102,Investment Security 0102,ETF,USD,LSE,Issuer 27,Approved,2026-05-16
+S00103,US0000000103,TK0103,Investment Security 0103,ETF,INR,NYSE,Issuer 28,Approved,2026-04-23
+S00104,US0000000104,TK0104,Investment Security 0104,Cash,JPY,NSE,Issuer 29,Rejected,2026-05-02
+S00105,US0000000105,TK0105,Investment Security 0105,ETF,INR,XETRA,Issuer 30,Under Review,2026-04-27
+S00106,US0000000106,TK0106,Investment Security 0106,Derivative,USD,TSE,Issuer 31,Approved,2026-05-02
+S00107,US0000000107,TK0107,Investment Security 0107,Cash,USD,NSE,Issuer 32,Approved,2026-05-18
+S00108,US0000000108,TK0108,Investment Security 0108,Cash,SGD,LSE,Issuer 33,Approved,2026-04-20
+S00109,US0000000109,TK0109,Investment Security 0109,Fixed Income,EUR,NYSE,Issuer 34,Under Review,2026-05-06
+S00110,US0000000110,TK0110,Investment Security 0110,ETF,EUR,XETRA,Issuer 35,Approved,2026-05-13
+S00111,,TK0111,Investment Security 0111,Equity,INR,TSE,Issuer 36,Approved,2026-04-28
+S00112,US0000000112,TK0112,Investment Security 0112,Derivative,JPY,NYSE,Issuer 37,Approved,2026-05-10
+S00113,US0000000113,TK0113,Investment Security 0113,Fixed Income,SGD,LSE,Issuer 38,Approved,2026-04-26
+S00114,US0000000114,TK0114,Investment Security 0114,Equity,JPY,XETRA,Issuer 39,Approved,2026-05-03
+S00115,US0000000115,TK0115,Investment Security 0115,Equity,JPY,TSE,Issuer 40,Under Review,2026-05-05
+S00116,US0000000116,TK0116,Investment Security 0116,Equity,SGD,XETRA,Issuer 41,Under Review,2026-05-17
+S00117,US0000000117,TK0117,Investment Security 0117,Equity,INR,XETRA,Issuer 42,Under Review,2026-05-14
+S00118,US0000000118,TK0118,Investment Security 0118,Equity,INR,NYSE,Issuer 43,Approved,2026-04-20
+S00119,US0000000119,TK0119,Investment Security 0119,ETF,INR,SGX,Issuer 44,Rejected,2026-04-17
+S00120,US0000000120,TK0120,Investment Security 0120,Fixed Income,EUR,TSE,Issuer 45,Under Review,2026-05-01
+S00121,,TK0121,Investment Security 0121,Cash,USD,NYSE,Issuer 46,Rejected,2026-05-04
+S00122,,TK0122,Investment Security 0122,ETF,USD,SGX,Issuer 47,Approved,2026-05-14
+S00123,US0000000123,TK0123,Investment Security 0123,ETF,SGD,TSE,Issuer 48,Approved,2026-04-25
+S00124,US0000000124,TK0124,Investment Security 0124,ETF,EUR,LSE,Issuer 49,Approved,2026-04-28
+S00125,US0000000125,TK0125,Investment Security 0125,Derivative,USD,SGX,Issuer 50,Rejected,2026-05-02
+S00126,US0000000126,TK0126,Investment Security 0126,Derivative,USD,NYSE,Issuer 51,Approved,2026-05-11
+S00127,US0000000127,TK0127,Investment Security 0127,Fixed Income,USD,NSE,Issuer 52,Approved,2026-05-18
+S00128,US0000000128,TK0128,Investment Security 0128,Derivative,GBP,NYSE,Issuer 53,Under Review,2026-04-17
+S00129,US0000000129,TK0129,Investment Security 0129,ETF,JPY,XETRA,Issuer 54,Under Review,2026-05-12
+S00130,US0000000130,TK0130,Investment Security 0130,Derivative,JPY,XETRA,Issuer 55,Approved,2026-04-28
+S00131,US0000000131,TK0131,Investment Security 0131,Derivative,JPY,NYSE,Issuer 56,Approved,2026-05-18
+S00132,US0000000132,TK0132,Investment Security 0132,Derivative,SGD,LSE,Issuer 57,Approved,2026-04-27
+S00133,US0000000133,TK0133,Investment Security 0133,ETF,JPY,SGX,Issuer 58,Approved,2026-05-14
+S00134,US0000000134,TK0134,Investment Security 0134,Equity,EUR,LSE,Issuer 59,Approved,2026-04-26
+S00135,US0000000135,TK0135,Investment Security 0135,Cash,GBP,TSE,Issuer 60,Approved,2026-05-13
+S00136,US0000000136,TK0136,Investment Security 0136,Cash,INR,TSE,Issuer 61,Approved,2026-05-03
+S00137,US0000000137,TK0137,Investment Security 0137,ETF,EUR,SGX,Issuer 62,Under Review,2026-05-06
+S00138,US0000000138,TK0138,Investment Security 0138,ETF,JPY,XETRA,Issuer 63,Under Review,2026-05-03
+S00139,US0000000139,TK0139,Investment Security 0139,Equity,USD,XETRA,Issuer 64,Under Review,2026-05-09
+S00140,US0000000140,TK0140,Investment Security 0140,ETF,EUR,NYSE,Issuer 65,Approved,2026-05-09
+S00141,US0000000141,TK0141,Investment Security 0141,ETF,SGD,SGX,Issuer 66,Under Review,2026-05-08
+S00142,US0000000142,TK0142,Investment Security 0142,Derivative,EUR,NSE,Issuer 67,Approved,2026-04-28
+S00143,US0000000143,TK0143,Investment Security 0143,ETF,SGD,NYSE,Issuer 68,Under Review,2026-04-22
+S00144,US0000000144,TK0144,Investment Security 0144,Equity,SGD,NYSE,Issuer 69,Rejected,2026-05-08
+S00145,US0000000145,TK0145,Investment Security 0145,Equity,EUR,XETRA,Issuer 70,Approved,2026-05-20
+S00146,US0000000146,TK0146,Investment Security 0146,ETF,SGD,SGX,Issuer 71,Approved,2026-05-14
+S00147,US0000000147,TK0147,Investment Security 0147,Derivative,SGD,LSE,Issuer 72,Under Review,2026-05-17
+S00148,US0000000148,TK0148,Investment Security 0148,Cash,SGD,LSE,Issuer 73,Approved,2026-04-28
+S00149,US0000000149,TK0149,Investment Security 0149,Cash,GBP,LSE,Issuer 74,Approved,2026-04-22
+S00150,US0000000150,TK0150,Investment Security 0150,ETF,SGD,SGX,Issuer 00,Under Review,2026-05-13
+S00151,US0000000151,TK0151,Investment Security 0151,Equity,EUR,LSE,Issuer 01,Under Review,2026-05-02
+S00152,US0000000152,TK0152,Investment Security 0152,Cash,GBP,TSE,Issuer 02,Approved,2026-05-04
+S00153,US0000000153,TK0153,Investment Security 0153,ETF,INR,TSE,Issuer 03,Approved,2026-05-05
+S00154,US0000000154,TK0154,Investment Security 0154,Cash,GBP,NSE,Issuer 04,Approved,2026-04-20
+S00155,US0000000155,TK0155,Investment Security 0155,Derivative,USD,TSE,Issuer 05,Under Review,2026-05-11
+S00156,US0000000156,TK0156,Investment Security 0156,Fixed Income,JPY,LSE,Issuer 06,Under Review,2026-04-29
+S00157,,TK0157,Investment Security 0157,ETF,GBP,SGX,Issuer 07,Approved,2026-05-02
+S00158,US0000000158,TK0158,Investment Security 0158,ETF,JPY,SGX,Issuer 08,Approved,2026-04-20
+S00159,US0000000159,TK0159,Investment Security 0159,Fixed Income,EUR,NYSE,Issuer 09,Approved,2026-05-13
+S00160,US0000000160,TK0160,Investment Security 0160,Derivative,EUR,NSE,Issuer 10,Rejected,2026-04-18
+S00161,US0000000161,TK0161,Investment Security 0161,Fixed Income,JPY,LSE,Issuer 11,Approved,2026-04-20
+S00162,US0000000162,TK0162,Investment Security 0162,Derivative,JPY,NSE,Issuer 12,Approved,2026-05-05
+S00163,US0000000163,TK0163,Investment Security 0163,ETF,INR,NSE,Issuer 13,Approved,2026-04-22
+S00164,US0000000164,TK0164,Investment Security 0164,ETF,INR,SGX,Issuer 14,Approved,2026-04-28
+S00165,US0000000165,TK0165,Investment Security 0165,Derivative,SGD,XETRA,Issuer 15,Approved,2026-05-09
+S00166,US0000000166,TK0166,Investment Security 0166,Equity,SGD,LSE,Issuer 16,Rejected,2026-04-21
+S00167,US0000000167,TK0167,Investment Security 0167,ETF,SGD,TSE,Issuer 17,Under Review,2026-05-20
+S00168,US0000000168,TK0168,Investment Security 0168,Equity,SGD,NSE,Issuer 18,Rejected,2026-05-16
+S00169,US0000000169,TK0169,Investment Security 0169,Equity,EUR,TSE,Issuer 19,Rejected,2026-04-19
+S00170,US0000000170,TK0170,Investment Security 0170,Cash,JPY,SGX,Issuer 20,Under Review,2026-04-23
+S00171,US0000000171,TK0171,Investment Security 0171,Cash,EUR,XETRA,Issuer 21,Approved,2026-05-10
+S00172,US0000000172,TK0172,Investment Security 0172,Derivative,SGD,NYSE,Issuer 22,Approved,2026-04-16
+S00173,US0000000173,TK0173,Investment Security 0173,Cash,SGD,TSE,Issuer 23,Approved,2026-04-28
+S00174,US0000000174,TK0174,Investment Security 0174,Derivative,GBP,XETRA,Issuer 24,Approved,2026-05-12
+S00175,US0000000175,TK0175,Investment Security 0175,Equity,INR,LSE,Issuer 25,Under Review,2026-04-20
+S00176,US0000000176,TK0176,Investment Security 0176,Fixed Income,USD,XETRA,Issuer 26,Under Review,2026-04-16
+S00177,US0000000177,TK0177,Investment Security 0177,Fixed Income,USD,NYSE,Issuer 27,Approved,2026-04-23
+S00178,US0000000178,TK0178,Investment Security 0178,Derivative,EUR,NYSE,Issuer 28,Approved,2026-04-29
+S00179,US0000000179,TK0179,Investment Security 0179,Equity,USD,NSE,Issuer 29,Rejected,2026-04-20
+S00180,US0000000180,TK0180,Investment Security 0180,Derivative,GBP,NSE,Issuer 30,Approved,2026-04-22
+S00181,US0000000181,TK0181,Investment Security 0181,Cash,SGD,SGX,Issuer 31,Approved,2026-05-03
+S00182,US0000000182,TK0182,Investment Security 0182,Equity,JPY,XETRA,Issuer 32,Approved,2026-04-24
+S00183,,TK0183,Investment Security 0183,Cash,INR,TSE,Issuer 33,Approved,2026-04-21
+S00184,US0000000184,TK0184,Investment Security 0184,Derivative,JPY,TSE,Issuer 34,Approved,2026-05-19
+S00185,US0000000185,TK0185,Investment Security 0185,Equity,USD,NYSE,Issuer 35,Approved,2026-05-04
+S00186,US0000000186,TK0186,Investment Security 0186,ETF,INR,LSE,Issuer 36,Approved,2026-04-18
+S00187,US0000000187,TK0187,Investment Security 0187,Fixed Income,INR,NSE,Issuer 37,Approved,2026-05-11
+S00188,US0000000188,TK0188,Investment Security 0188,Derivative,USD,NSE,Issuer 38,Approved,2026-04-29
+S00189,US0000000189,TK0189,Investment Security 0189,Equity,INR,NSE,Issuer 39,Approved,2026-05-04
+S00190,US0000000190,TK0190,Investment Security 0190,ETF,INR,TSE,Issuer 40,Rejected,2026-04-30
+S00191,US0000000191,TK0191,Investment Security 0191,ETF,GBP,TSE,Issuer 41,Approved,2026-05-09
+S00192,US0000000192,TK0192,Investment Security 0192,ETF,SGD,NSE,Issuer 42,Approved,2026-04-28
+S00193,US0000000193,TK0193,Investment Security 0193,Cash,SGD,TSE,Issuer 43,Under Review,2026-04-24
+S00194,US0000000194,TK0194,Investment Security 0194,Cash,GBP,NYSE,Issuer 44,Approved,2026-04-25
+S00195,US0000000195,TK0195,Investment Security 0195,Equity,SGD,SGX,Issuer 45,Rejected,2026-04-21
+S00196,US0000000196,TK0196,Investment Security 0196,Derivative,EUR,TSE,Issuer 46,Approved,2026-05-12
+S00197,US0000000197,TK0197,Investment Security 0197,Equity,USD,NSE,Issuer 47,Approved,2026-05-16
+S00198,US0000000198,TK0198,Investment Security 0198,Equity,INR,NSE,Issuer 48,Rejected,2026-05-02
+S00199,US0000000199,TK0199,Investment Security 0199,ETF,USD,NSE,Issuer 49,Rejected,2026-05-15
+S00200,US0000000200,TK0200,Investment Security 0200,Cash,EUR,LSE,Issuer 50,Under Review,2026-04-29
+S00201,US0000000201,TK0201,Investment Security 0201,ETF,GBP,TSE,Issuer 51,Approved,2026-05-07
+S00202,US0000000202,TK0202,Investment Security 0202,ETF,JPY,SGX,Issuer 52,Approved,2026-04-25
+S00203,US0000000203,TK0203,Investment Security 0203,Derivative,SGD,SGX,Issuer 53,Under Review,2026-05-04
+S00204,US0000000204,TK0204,Investment Security 0204,ETF,SGD,LSE,Issuer 54,Approved,2026-05-01
+S00205,US0000000205,TK0205,Investment Security 0205,ETF,INR,XETRA,Issuer 55,Approved,2026-04-17
+S00206,US0000000206,TK0206,Investment Security 0206,Derivative,SGD,XETRA,Issuer 56,Approved,2026-04-29
+S00207,US0000000207,TK0207,Investment Security 0207,Equity,JPY,NSE,Issuer 57,Approved,2026-04-18
+S00208,US0000000208,TK0208,Investment Security 0208,Cash,SGD,XETRA,Issuer 58,Approved,2026-05-12
+S00209,US0000000209,TK0209,Investment Security 0209,Fixed Income,INR,XETRA,Issuer 59,Rejected,2026-04-17
+S00210,US0000000210,TK0210,Investment Security 0210,ETF,USD,NYSE,Issuer 60,Approved,2026-05-13
+S00211,US0000000211,TK0211,Investment Security 0211,Cash,EUR,NSE,Issuer 61,Under Review,2026-04-25
+S00212,US0000000212,TK0212,Investment Security 0212,Derivative,GBP,NYSE,Issuer 62,Rejected,2026-05-19
+S00213,US0000000213,TK0213,Investment Security 0213,Derivative,JPY,SGX,Issuer 63,Approved,2026-04-27
+S00214,US0000000214,TK0214,Investment Security 0214,Cash,GBP,TSE,Issuer 64,Rejected,2026-04-20
+S00215,US0000000215,TK0215,Investment Security 0215,Equity,USD,LSE,Issuer 65,Approved,2026-05-11
+S00216,US0000000216,TK0216,Investment Security 0216,ETF,GBP,NYSE,Issuer 66,Approved,2026-05-15
+S00217,US0000000217,TK0217,Investment Security 0217,Cash,JPY,NYSE,Issuer 67,Rejected,2026-05-07
+S00218,,TK0218,Investment Security 0218,Fixed Income,SGD,LSE,Issuer 68,Approved,2026-05-18
+S00219,US0000000219,TK0219,Investment Security 0219,Fixed Income,EUR,XETRA,Issuer 69,Rejected,2026-05-20
+S00220,US0000000220,TK0220,Investment Security 0220,Cash,EUR,SGX,Issuer 70,Approved,2026-05-06
+S00221,US0000000221,TK0221,Investment Security 0221,Derivative,GBP,LSE,Issuer 71,Under Review,2026-04-21
+S00222,US0000000222,TK0222,Investment Security 0222,Fixed Income,GBP,NSE,Issuer 72,Approved,2026-05-06
+S00223,US0000000223,TK0223,Investment Security 0223,Equity,SGD,SGX,Issuer 73,Rejected,2026-05-11
+S00224,US0000000224,TK0224,Investment Security 0224,ETF,GBP,NYSE,Issuer 74,Under Review,2026-05-13
+S00225,US0000000225,TK0225,Investment Security 0225,Cash,INR,TSE,Issuer 00,Rejected,2026-05-18
+S00226,US0000000226,TK0226,Investment Security 0226,ETF,EUR,TSE,Issuer 01,Rejected,2026-05-07
+S00227,US0000000227,TK0227,Investment Security 0227,Equity,USD,TSE,Issuer 02,Under Review,2026-05-09
+S00228,,TK0228,Investment Security 0228,ETF,GBP,SGX,Issuer 03,Rejected,2026-05-05
+S00229,US0000000229,TK0229,Investment Security 0229,ETF,GBP,NYSE,Issuer 04,Under Review,2026-05-09
+S00230,US0000000230,TK0230,Investment Security 0230,Derivative,EUR,LSE,Issuer 05,Approved,2026-04-30
+S00231,US0000000231,TK0231,Investment Security 0231,Derivative,INR,XETRA,Issuer 06,Approved,2026-04-25
+S00232,US0000000232,TK0232,Investment Security 0232,Fixed Income,EUR,LSE,Issuer 07,Under Review,2026-05-20
+S00233,US0000000233,TK0233,Investment Security 0233,ETF,USD,NYSE,Issuer 08,Approved,2026-05-20
+S00234,US0000000234,TK0234,Investment Security 0234,ETF,INR,NSE,Issuer 09,Rejected,2026-05-11
+S00235,US0000000235,TK0235,Investment Security 0235,Equity,EUR,SGX,Issuer 10,Under Review,2026-05-12
+S00236,US0000000236,TK0236,Investment Security 0236,ETF,JPY,XETRA,Issuer 11,Approved,2026-05-17
+S00237,US0000000237,TK0237,Investment Security 0237,Equity,USD,SGX,Issuer 12,Rejected,2026-04-19
+S00238,US0000000238,TK0238,Investment Security 0238,Equity,JPY,LSE,Issuer 13,Rejected,2026-05-17
+S00239,US0000000239,TK0239,Investment Security 0239,Fixed Income,INR,LSE,Issuer 14,Approved,2026-04-21
+S00240,US0000000240,TK0240,Investment Security 0240,Cash,XXX,NYSE,Issuer 15,Approved,2026-05-18
+S00241,US0000000241,TK0241,Investment Security 0241,Equity,GBP,NYSE,Issuer 16,Approved,2026-04-28
+S00242,US0000000242,TK0242,Investment Security 0242,Cash,SGD,LSE,Issuer 17,Rejected,2026-05-07
+S00243,US0000000243,TK0243,Investment Security 0243,Fixed Income,INR,SGX,Issuer 18,Approved,2026-05-01
+S00244,US0000000244,TK0244,Investment Security 0244,Cash,SGD,XETRA,Issuer 19,Approved,2026-05-02
+S00245,US0000000245,TK0245,Investment Security 0245,Equity,EUR,NSE,Issuer 20,Under Review,2026-05-13
+S00246,US0000000246,TK0246,Investment Security 0246,Derivative,SGD,NSE,Issuer 21,Approved,2026-05-17
+S00247,US0000000247,TK0247,Investment Security 0247,ETF,INR,NYSE,Issuer 22,Approved,2026-04-20
+S00248,US0000000248,TK0248,Investment Security 0248,Fixed Income,SGD,NSE,Issuer 23,Rejected,2026-04-25
+S00249,US0000000249,TK0249,Investment Security 0249,Fixed Income,EUR,NSE,Issuer 24,Rejected,2026-04-24
+S00250,US0000000250,TK0250,Investment Security 0250,ETF,INR,XETRA,Issuer 25,Approved,2026-04-29
+S00251,US0000000251,TK0251,Investment Security 0251,ETF,SGD,LSE,Issuer 26,Approved,2026-05-03
+S00252,US0000000252,TK0252,Investment Security 0252,Derivative,EUR,SGX,Issuer 27,Approved,2026-04-21
+S00253,US0000000253,TK0253,Investment Security 0253,Fixed Income,SGD,NSE,Issuer 28,Under Review,2026-05-15
+S00254,US0000000254,TK0254,Investment Security 0254,Fixed Income,SGD,NYSE,Issuer 29,Approved,2026-04-29
+S00255,US0000000255,TK0255,Investment Security 0255,Equity,GBP,TSE,Issuer 30,Under Review,2026-05-13
+S00256,US0000000256,TK0256,Investment Security 0256,Fixed Income,JPY,TSE,Issuer 31,Approved,2026-04-28
+S00257,US0000000257,TK0257,Investment Security 0257,Fixed Income,GBP,SGX,Issuer 32,Approved,2026-05-07
+S00258,US0000000258,TK0258,Investment Security 0258,Cash,INR,TSE,Issuer 33,Approved,2026-05-06
+S00259,US0000000259,TK0259,Investment Security 0259,Derivative,SGD,XETRA,Issuer 34,Approved,2026-05-09
+S00260,US0000000260,TK0260,Investment Security 0260,Derivative,JPY,LSE,Issuer 35,Approved,2026-04-30
+S00261,US0000000261,TK0261,Investment Security 0261,Fixed Income,EUR,NYSE,Issuer 36,Approved,2026-05-18
+S00262,US0000000262,TK0262,Investment Security 0262,Fixed Income,INR,TSE,Issuer 37,Under Review,2026-04-23
+S00263,US0000000263,TK0263,Investment Security 0263,ETF,JPY,NSE,Issuer 38,Under Review,2026-05-06
+S00264,US0000000264,TK0264,Investment Security 0264,ETF,INR,XETRA,Issuer 39,Rejected,2026-04-16
+S00265,US0000000265,TK0265,Investment Security 0265,Derivative,EUR,NSE,Issuer 40,Approved,2026-05-05
+S00266,US0000000266,TK0266,Investment Security 0266,Cash,JPY,XETRA,Issuer 41,Under Review,2026-05-16
+S00267,US0000000267,TK0267,Investment Security 0267,ETF,JPY,SGX,Issuer 42,Approved,2026-05-10
+S00268,US0000000268,TK0268,Investment Security 0268,Fixed Income,INR,SGX,Issuer 43,Approved,2026-05-04
+S00269,US0000000269,TK0269,Investment Security 0269,Cash,GBP,NYSE,Issuer 44,Approved,2026-05-07
+S00270,US0000000270,TK0270,Investment Security 0270,ETF,INR,SGX,Issuer 45,Under Review,2026-05-11
+S00271,US0000000271,TK0271,Investment Security 0271,Cash,INR,TSE,Issuer 46,Approved,2026-05-09
+S00272,US0000000272,TK0272,Investment Security 0272,Fixed Income,EUR,NSE,Issuer 47,Approved,2026-04-25
+S00273,US0000000273,TK0273,Investment Security 0273,Fixed Income,SGD,SGX,Issuer 48,Rejected,2026-05-07
+S00274,US0000000274,TK0274,Investment Security 0274,Equity,INR,LSE,Issuer 49,Under Review,2026-05-15
+S00275,US0000000275,TK0275,Investment Security 0275,Derivative,USD,NSE,Issuer 50,Rejected,2026-04-29
+S00276,US0000000276,TK0276,Investment Security 0276,ETF,EUR,XETRA,Issuer 51,Approved,2026-04-25
+S00277,US0000000277,TK0277,Investment Security 0277,Fixed Income,JPY,LSE,Issuer 52,Rejected,2026-05-03
+S00278,US0000000278,TK0278,Investment Security 0278,ETF,JPY,SGX,Issuer 53,Rejected,2026-04-25
+S00279,US0000000279,TK0279,Investment Security 0279,Equity,INR,TSE,Issuer 54,Rejected,2026-05-14
+S00280,US0000000280,TK0280,Investment Security 0280,Cash,GBP,TSE,Issuer 55,Approved,2026-05-15
+S00281,US0000000281,TK0281,Investment Security 0281,ETF,GBP,LSE,Issuer 56,Under Review,2026-04-23
+S00282,US0000000282,TK0282,Investment Security 0282,Fixed Income,SGD,NYSE,Issuer 57,Under Review,2026-04-23
+S00283,US0000000283,TK0283,Investment Security 0283,Derivative,GBP,SGX,Issuer 58,Approved,2026-05-03
+S00284,,TK0284,Investment Security 0284,Derivative,JPY,NYSE,Issuer 59,Rejected,2026-05-04
+S00285,US0000000285,TK0285,Investment Security 0285,Cash,USD,NYSE,Issuer 60,Rejected,2026-05-04
+S00286,US0000000286,TK0286,Investment Security 0286,Derivative,INR,NYSE,Issuer 61,Rejected,2026-05-13
+S00287,US0000000287,TK0287,Investment Security 0287,Equity,EUR,LSE,Issuer 62,Under Review,2026-04-26
+S00288,US0000000288,TK0288,Investment Security 0288,ETF,GBP,XETRA,Issuer 63,Approved,2026-05-07
+S00289,US0000000289,TK0289,Investment Security 0289,Derivative,INR,NYSE,Issuer 64,Under Review,2026-04-24
+S00290,US0000000290,TK0290,Investment Security 0290,Cash,USD,NYSE,Issuer 65,Approved,2026-05-05
+S00291,US0000000291,TK0291,Investment Security 0291,ETF,USD,XETRA,Issuer 66,Under Review,2026-04-21
+S00292,US0000000292,TK0292,Investment Security 0292,Cash,INR,NYSE,Issuer 67,Under Review,2026-04-21
+S00293,US0000000293,TK0293,Investment Security 0293,Equity,JPY,LSE,Issuer 68,Rejected,2026-04-22
+S00294,US0000000294,TK0294,Investment Security 0294,Fixed Income,USD,XETRA,Issuer 69,Under Review,2026-05-11
+S00295,US0000000295,TK0295,Investment Security 0295,Cash,SGD,SGX,Issuer 70,Approved,2026-04-27
+S00296,US0000000296,TK0296,Investment Security 0296,Equity,GBP,NSE,Issuer 71,Under Review,2026-04-24
+S00297,US0000000297,TK0297,Investment Security 0297,Derivative,SGD,SGX,Issuer 72,Under Review,2026-04-25
+S00298,US0000000298,TK0298,Investment Security 0298,Fixed Income,USD,SGX,Issuer 73,Approved,2026-04-20
+S00299,US0000000299,TK0299,Investment Security 0299,Equity,SGD,SGX,Issuer 74,Under Review,2026-05-15
+S00300,US0000000300,TK0300,Investment Security 0300,Equity,INR,LSE,Issuer 00,Under Review,2026-04-28
+S00301,US0000000301,TK0301,Investment Security 0301,Cash,JPY,LSE,Issuer 01,Approved,2026-04-26
+S00302,US0000000302,TK0302,Investment Security 0302,Cash,JPY,TSE,Issuer 02,Approved,2026-05-08
+S00303,US0000000303,TK0303,Investment Security 0303,Equity,EUR,NYSE,Issuer 03,Approved,2026-05-12
+S00304,US0000000304,TK0304,Investment Security 0304,Derivative,EUR,LSE,Issuer 04,Rejected,2026-05-01
+S00305,US0000000305,TK0305,Investment Security 0305,Equity,SGD,NSE,Issuer 05,Approved,2026-05-11
+S00306,US0000000306,TK0306,Investment Security 0306,Cash,GBP,SGX,Issuer 06,Approved,2026-04-30
+S00307,US0000000307,TK0307,Investment Security 0307,Fixed Income,EUR,SGX,Issuer 07,Approved,2026-05-16
+S00308,US0000000308,TK0308,Investment Security 0308,Equity,XXX,NSE,Issuer 08,Rejected,2026-05-07
+S00309,US0000000309,TK0309,Investment Security 0309,Cash,SGD,XETRA,Issuer 09,Approved,2026-05-07
+S00310,US0000000310,TK0310,Investment Security 0310,Cash,EUR,TSE,Issuer 10,Rejected,2026-04-25
+S00311,US0000000311,TK0311,Investment Security 0311,Equity,SGD,NYSE,Issuer 11,Approved,2026-05-20
+S00312,US0000000312,TK0312,Investment Security 0312,Fixed Income,USD,NSE,Issuer 12,Approved,2026-05-08
+S00313,US0000000313,TK0313,Investment Security 0313,Cash,INR,XETRA,Issuer 13,Rejected,2026-04-28
+S00314,US0000000314,TK0314,Investment Security 0314,Fixed Income,GBP,XETRA,Issuer 14,Approved,2026-05-03
+S00315,US0000000315,TK0315,Investment Security 0315,Derivative,INR,SGX,Issuer 15,Under Review,2026-04-24
+S00316,US0000000316,TK0316,Investment Security 0316,Cash,INR,TSE,Issuer 16,Approved,2026-04-20
+S00317,US0000000317,TK0317,Investment Security 0317,Equity,EUR,SGX,Issuer 17,Under Review,2026-04-23
+S00318,US0000000318,TK0318,Investment Security 0318,ETF,USD,NSE,Issuer 18,Under Review,2026-05-09
+S00319,US0000000319,TK0319,Investment Security 0319,ETF,INR,XETRA,Issuer 19,Rejected,2026-05-16
+S00320,US0000000320,TK0320,Investment Security 0320,Cash,SGD,TSE,Issuer 20,Approved,2026-05-17
+S00321,US0000000321,TK0321,Investment Security 0321,ETF,EUR,SGX,Issuer 21,Approved,2026-04-28
+S00322,US0000000322,TK0322,Investment Security 0322,Cash,INR,SGX,Issuer 22,Approved,2026-05-16
+S00323,US0000000323,TK0323,Investment Security 0323,ETF,USD,SGX,Issuer 23,Under Review,2026-04-21
+S00324,US0000000324,TK0324,Investment Security 0324,ETF,GBP,SGX,Issuer 24,Under Review,2026-04-30
+S00325,US0000000325,TK0325,Investment Security 0325,Derivative,USD,NSE,Issuer 25,Approved,2026-05-19
+S00326,US0000000326,TK0326,Investment Security 0326,Cash,USD,SGX,Issuer 26,Approved,2026-04-23
+S00327,US0000000327,TK0327,Investment Security 0327,Derivative,JPY,NYSE,Issuer 27,Approved,2026-05-14
+S00328,US0000000328,TK0328,Investment Security 0328,Derivative,SGD,NSE,Issuer 28,Approved,2026-04-16
+S00329,US0000000329,TK0329,Investment Security 0329,Cash,SGD,XETRA,Issuer 29,Rejected,2026-05-11
+S00330,US0000000330,TK0330,Investment Security 0330,Derivative,JPY,TSE,Issuer 30,Rejected,2026-05-01
+S00331,US0000000331,TK0331,Investment Security 0331,Equity,USD,NYSE,Issuer 31,Approved,2026-05-04
+S00332,US0000000332,TK0332,Investment Security 0332,Cash,SGD,XETRA,Issuer 32,Rejected,2026-05-08
+S00333,US0000000333,TK0333,Investment Security 0333,Cash,USD,NSE,Issuer 33,Rejected,2026-05-14
+S00334,US0000000334,TK0334,Investment Security 0334,Fixed Income,EUR,XETRA,Issuer 34,Under Review,2026-05-18
+S00335,US0000000335,TK0335,Investment Security 0335,ETF,EUR,SGX,Issuer 35,Rejected,2026-05-02
+S00336,US0000000336,TK0336,Investment Security 0336,Derivative,JPY,LSE,Issuer 36,Under Review,2026-04-16
+S00337,US0000000337,TK0337,Investment Security 0337,Derivative,USD,TSE,Issuer 37,Under Review,2026-05-08
+S00338,US0000000338,TK0338,Investment Security 0338,Derivative,SGD,NYSE,Issuer 38,Under Review,2026-05-10
+S00339,US0000000339,TK0339,Investment Security 0339,Cash,EUR,TSE,Issuer 39,Rejected,2026-04-28
+S00340,US0000000340,TK0340,Investment Security 0340,Equity,SGD,SGX,Issuer 40,Under Review,2026-04-16
+S00341,,TK0341,Investment Security 0341,Cash,INR,SGX,Issuer 41,Approved,2026-05-02
+S00342,US0000000342,TK0342,Investment Security 0342,ETF,EUR,XETRA,Issuer 42,Under Review,2026-04-17
+S00343,US0000000343,TK0343,Investment Security 0343,Fixed Income,GBP,LSE,Issuer 43,Approved,2026-04-26
+S00344,,TK0344,Investment Security 0344,Fixed Income,USD,NSE,Issuer 44,Approved,2026-04-23
+S00345,US0000000345,TK0345,Investment Security 0345,ETF,GBP,SGX,Issuer 45,Under Review,2026-05-12
+S00346,US0000000346,TK0346,Investment Security 0346,Fixed Income,JPY,XETRA,Issuer 46,Under Review,2026-05-01
+S00347,US0000000347,TK0347,Investment Security 0347,Cash,EUR,SGX,Issuer 47,Approved,2026-04-26
+S00348,US0000000348,TK0348,Investment Security 0348,ETF,SGD,LSE,Issuer 48,Approved,2026-05-08
+S00349,US0000000349,TK0349,Investment Security 0349,Cash,INR,NSE,Issuer 49,Approved,2026-04-25
+S00350,US0000000350,TK0350,Investment Security 0350,Derivative,GBP,XETRA,Issuer 50,Approved,2026-05-07
+S00351,US0000000351,TK0351,Investment Security 0351,Fixed Income,EUR,LSE,Issuer 51,Approved,2026-04-25
+S00352,US0000000352,TK0352,Investment Security 0352,ETF,JPY,XETRA,Issuer 52,Approved,2026-05-05
+S00353,,TK0353,Investment Security 0353,Cash,GBP,NYSE,Issuer 53,Rejected,2026-05-18
+S00354,US0000000354,TK0354,Investment Security 0354,Derivative,SGD,NYSE,Issuer 54,Approved,2026-05-17
+S00355,US0000000355,TK0355,Investment Security 0355,ETF,GBP,SGX,Issuer 55,Approved,2026-04-17
+S00356,US0000000356,TK0356,Investment Security 0356,Derivative,JPY,LSE,Issuer 56,Approved,2026-04-28
+S00357,US0000000357,TK0357,Investment Security 0357,Fixed Income,SGD,LSE,Issuer 57,Approved,2026-04-30
+S00358,US0000000358,TK0358,Investment Security 0358,Fixed Income,SGD,LSE,Issuer 58,Rejected,2026-04-24
+S00359,US0000000359,TK0359,Investment Security 0359,Derivative,EUR,NYSE,Issuer 59,Rejected,2026-05-11
+S00360,US0000000360,TK0360,Investment Security 0360,Equity,GBP,XETRA,Issuer 60,Approved,2026-05-08
+S00361,US0000000361,TK0361,Investment Security 0361,ETF,JPY,SGX,Issuer 61,Approved,2026-05-05
+S00362,US0000000362,TK0362,Investment Security 0362,ETF,GBP,NYSE,Issuer 62,Approved,2026-04-27
+S00363,US0000000363,TK0363,Investment Security 0363,ETF,EUR,TSE,Issuer 63,Rejected,2026-05-02
+S00364,US0000000364,TK0364,Investment Security 0364,Fixed Income,INR,NSE,Issuer 64,Rejected,2026-05-11
+S00365,US0000000365,TK0365,Investment Security 0365,Fixed Income,SGD,XETRA,Issuer 65,Rejected,2026-05-02
+S00366,US0000000366,TK0366,Investment Security 0366,Equity,GBP,XETRA,Issuer 66,Under Review,2026-05-07
+S00367,,TK0367,Investment Security 0367,ETF,GBP,XETRA,Issuer 67,Under Review,2026-05-12
+S00368,US0000000368,TK0368,Investment Security 0368,Derivative,JPY,NYSE,Issuer 68,Rejected,2026-05-14
+S00369,US0000000369,TK0369,Investment Security 0369,Equity,INR,NYSE,Issuer 69,Approved,2026-05-11
+S00370,US0000000370,TK0370,Investment Security 0370,Equity,EUR,SGX,Issuer 70,Rejected,2026-05-02
+S00371,US0000000371,TK0371,Investment Security 0371,Equity,SGD,NYSE,Issuer 71,Approved,2026-05-08
+S00372,US0000000372,TK0372,Investment Security 0372,Cash,INR,TSE,Issuer 72,Approved,2026-05-06
+S00373,US0000000373,TK0373,Investment Security 0373,Derivative,JPY,NSE,Issuer 73,Approved,2026-04-23
+S00374,US0000000374,TK0374,Investment Security 0374,Equity,JPY,NSE,Issuer 74,Rejected,2026-04-26
+S00375,US0000000375,TK0375,Investment Security 0375,ETF,USD,NYSE,Issuer 00,Approved,2026-05-05
+S00376,US0000000376,TK0376,Investment Security 0376,ETF,SGD,LSE,Issuer 01,Under Review,2026-04-30
+S00377,US0000000377,TK0377,Investment Security 0377,Derivative,USD,TSE,Issuer 02,Approved,2026-05-19
+S00378,US0000000378,TK0378,Investment Security 0378,Fixed Income,USD,NYSE,Issuer 03,Rejected,2026-05-06
+S00379,US0000000379,TK0379,Investment Security 0379,Cash,SGD,XETRA,Issuer 04,Approved,2026-05-05
+S00380,US0000000380,TK0380,Investment Security 0380,ETF,EUR,SGX,Issuer 05,Approved,2026-05-10
+S00381,US0000000381,TK0381,Investment Security 0381,Fixed Income,USD,TSE,Issuer 06,Rejected,2026-05-13
+S00382,US0000000382,TK0382,Investment Security 0382,ETF,JPY,XETRA,Issuer 07,Under Review,2026-04-25
+S00383,US0000000383,TK0383,Investment Security 0383,Fixed Income,EUR,TSE,Issuer 08,Under Review,2026-05-20
+S00384,US0000000384,TK0384,Investment Security 0384,ETF,GBP,XETRA,Issuer 09,Under Review,2026-04-16
+S00385,US0000000385,TK0385,Investment Security 0385,Fixed Income,SGD,NYSE,Issuer 10,Rejected,2026-04-16
+S00386,,TK0386,Investment Security 0386,ETF,INR,TSE,Issuer 11,Approved,2026-04-29
+S00387,US0000000387,TK0387,Investment Security 0387,Fixed Income,USD,LSE,Issuer 12,Under Review,2026-05-10
+S00388,US0000000388,TK0388,Investment Security 0388,ETF,JPY,LSE,Issuer 13,Approved,2026-05-10
+S00389,US0000000389,TK0389,Investment Security 0389,Derivative,USD,SGX,Issuer 14,Approved,2026-05-02
+S00390,US0000000390,TK0390,Investment Security 0390,Derivative,EUR,XETRA,Issuer 15,Rejected,2026-04-27
+S00391,US0000000391,TK0391,Investment Security 0391,Fixed Income,EUR,NYSE,Issuer 16,Under Review,2026-05-08
+S00392,US0000000392,TK0392,Investment Security 0392,ETF,SGD,SGX,Issuer 17,Rejected,2026-05-05
+S00393,US0000000393,TK0393,Investment Security 0393,Fixed Income,USD,TSE,Issuer 18,Approved,2026-05-19
+S00394,US0000000394,TK0394,Investment Security 0394,Fixed Income,INR,TSE,Issuer 19,Under Review,2026-04-19
+S00395,US0000000395,TK0395,Investment Security 0395,Derivative,GBP,NYSE,Issuer 20,Approved,2026-04-19
+S00396,US0000000396,TK0396,Investment Security 0396,Derivative,INR,SGX,Issuer 21,Rejected,2026-05-11
+S00397,US0000000397,TK0397,Investment Security 0397,Equity,INR,SGX,Issuer 22,Rejected,2026-04-18
+S00398,US0000000398,TK0398,Investment Security 0398,Fixed Income,USD,XETRA,Issuer 23,Rejected,2026-04-21
+S00399,US0000000399,TK0399,Investment Security 0399,Equity,EUR,LSE,Issuer 24,Approved,2026-05-14
+S00400,US0000000400,TK0400,Investment Security 0400,Cash,INR,TSE,Issuer 25,Under Review,2026-05-15
+S00401,US0000000401,TK0401,Investment Security 0401,Derivative,USD,NSE,Issuer 26,Approved,2026-05-06
+S00402,US0000000402,TK0402,Investment Security 0402,Equity,JPY,NSE,Issuer 27,Rejected,2026-04-26
+S00403,US0000000403,TK0403,Investment Security 0403,Derivative,JPY,TSE,Issuer 28,Approved,2026-05-07
+S00404,US0000000404,TK0404,Investment Security 0404,Fixed Income,INR,XETRA,Issuer 29,Under Review,2026-04-25
+S00405,US0000000405,TK0405,Investment Security 0405,Fixed Income,JPY,XETRA,Issuer 30,Under Review,2026-05-15
+S00406,,TK0406,Investment Security 0406,ETF,GBP,LSE,Issuer 31,Approved,2026-04-18
+S00407,US0000000407,TK0407,Investment Security 0407,Derivative,INR,SGX,Issuer 32,Approved,2026-04-27
+S00408,US0000000408,TK0408,Investment Security 0408,Derivative,GBP,NSE,Issuer 33,Approved,2026-05-12
+S00409,US0000000409,TK0409,Investment Security 0409,Equity,USD,XETRA,Issuer 34,Approved,2026-04-23
+S00410,US0000000410,TK0410,Investment Security 0410,Derivative,EUR,SGX,Issuer 35,Approved,2026-05-06
+S00411,US0000000411,TK0411,Investment Security 0411,ETF,INR,NSE,Issuer 36,Under Review,2026-04-24
+S00412,US0000000412,TK0412,Investment Security 0412,Cash,USD,SGX,Issuer 37,Under Review,2026-04-26
+S00413,US0000000413,TK0413,Investment Security 0413,ETF,INR,NYSE,Issuer 38,Approved,2026-04-27
+S00414,,TK0414,Investment Security 0414,Cash,EUR,LSE,Issuer 39,Approved,2026-05-16
+S00415,US0000000415,TK0415,Investment Security 0415,Fixed Income,GBP,XETRA,Issuer 40,Rejected,2026-05-20
+S00416,US0000000416,TK0416,Investment Security 0416,Derivative,SGD,XETRA,Issuer 41,Under Review,2026-04-26
+S00417,US0000000417,TK0417,Investment Security 0417,Fixed Income,SGD,SGX,Issuer 42,Approved,2026-05-12
+S00418,US0000000418,TK0418,Investment Security 0418,Cash,GBP,NSE,Issuer 43,Rejected,2026-05-18
+S00419,US0000000419,TK0419,Investment Security 0419,Derivative,GBP,NYSE,Issuer 44,Under Review,2026-05-02
+S00420,US0000000420,TK0420,Investment Security 0420,Derivative,JPY,NSE,Issuer 45,Approved,2026-04-18
+S00001,US0000000001,TK0001,Investment Security 0001,Fixed Income,XXX,TSE,Issuer 01,Rejected,2026-05-04
+S00002,US0000000002,TK0002,Investment Security 0002,ETF,JPY,XETRA,Issuer 02,Approved,2026-05-12
+S00003,US0000000003,TK0003,Investment Security 0003,Derivative,USD,NYSE,Issuer 03,Approved,2026-04-27

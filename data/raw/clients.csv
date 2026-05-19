@@ -1,0 +1,181 @@
+client_id,client_name,region,onboarding_date,client_status,owner_team,last_updated_at,country
+C0001,Client Mandate 001,EMEA,2019-11-06,Active,Data Governance,2026-05-17,FR
+C0002,Client Mandate 002,APAC,2019-11-19,Dormant,Client Data Ops,2026-05-11,JP
+C0003,Client Mandate 003,APAC,2021-06-11,Pending,Client Data Ops,2026-05-04,IN
+C0004,Client Mandate 004,Americas,2020-09-03,Active,Portfolio Ops,2026-05-08,CA
+C0005,Client Mandate 005,Americas,2021-02-08,Active,Data Governance,2026-05-20,CA
+C0006,Client Mandate 006,APAC,2020-02-20,Active,Client Data Ops,2026-05-04,SG
+C0007,Client Mandate 007,Americas,2020-01-20,Active,Data Governance,2026-05-13,BR
+C0008,Client Mandate 008,APAC,2022-08-29,Pending,Portfolio Ops,2026-05-07,JP
+C0009,Client Mandate 009,APAC,2020-07-28,Pending,Data Governance,2026-05-07,SG
+C0010,Client Mandate 010,EMEA,2019-11-13,Active,Portfolio Ops,2026-05-08,FR
+C0011,Client Mandate 011,Americas,2024-04-08,Active,Portfolio Ops,2026-05-12,US
+C0012,Client Mandate 012,Americas,2026-01-19,Dormant,Portfolio Ops,2026-05-12,CA
+C0013,Client Mandate 013,Americas,2025-03-04,Active,Data Governance,2026-05-18,US
+C0014,Client Mandate 014,EMEA,2026-03-03,Active,Portfolio Ops,2026-05-09,GB
+C0015,Client Mandate 015,EMEA,2023-04-17,Dormant,Data Governance,2026-05-15,FR
+C0016,,EMEA,2026-03-29,Dormant,Data Governance,2026-05-13,DE
+C0017,Client Mandate 017,APAC,2024-07-16,Active,Client Data Ops,2026-05-17,IN
+C0018,Client Mandate 018,APAC,2024-08-01,Dormant,Data Governance,2026-05-06,SG
+C0019,Client Mandate 019,EMEA,2021-05-09,Active,Portfolio Ops,2026-05-02,GB
+C0020,Client Mandate 020,APAC,2024-08-12,Pending,Client Data Ops,2026-05-13,IN
+C0021,Client Mandate 021,Americas,2019-08-16,Pending,Client Data Ops,2026-05-12,CA
+C0022,Client Mandate 022,Americas,2025-01-18,Dormant,Client Data Ops,2026-05-11,CA
+C0023,Client Mandate 023,EMEA,2019-06-20,Active,Portfolio Ops,2026-05-19,GB
+C0024,Client Mandate 024,Americas,2022-05-07,Active,Client Data Ops,2026-05-05,CA
+C0025,Client Mandate 025,Americas,2024-08-24,Dormant,Portfolio Ops,2026-05-03,CA
+C0026,Client Mandate 026,EMEA,2026-02-08,Active,Data Governance,2026-05-10,GB
+C0027,,EMEA,2024-03-16,Active,Data Governance,2026-05-19,FR
+C0028,Client Mandate 028,APAC,2022-03-07,Active,Data Governance,2026-05-14,IN
+C0029,Client Mandate 029,EMEA,2025-08-10,Pending,Client Data Ops,2026-05-17,DE
+C0030,Client Mandate 030,EMEA,2025-03-15,Dormant,Client Data Ops,2026-05-04,GB
+C0031,Client Mandate 031,EMEA,2025-07-26,Pending,Data Governance,2026-05-04,FR
+C0032,Client Mandate 032,Americas,2021-07-23,Active,Data Governance,2026-05-13,US
+C0033,Client Mandate 033,Americas,2025-10-03,Active,Data Governance,2026-05-13,BR
+C0034,Client Mandate 034,Americas,2026-03-27,Active,Client Data Ops,2026-05-04,BR
+C0035,Client Mandate 035,EMEA,2023-02-21,Dormant,Data Governance,2026-05-19,GB
+C0036,,Americas,2024-03-04,Active,Portfolio Ops,2026-05-05,US
+C0037,Client Mandate 037,EMEA,2022-04-29,Active,Portfolio Ops,2026-05-01,GB
+C0038,Client Mandate 038,Americas,2019-09-15,Dormant,Portfolio Ops,2026-05-12,US
+C0039,Client Mandate 039,APAC,2020-04-12,Dormant,Portfolio Ops,2026-05-05,SG
+C0040,Client Mandate 040,Americas,2022-07-21,Pending,Data Governance,2026-05-06,US
+C0041,Client Mandate 041,Americas,2021-10-22,Active,Data Governance,2026-05-03,BR
+C0042,Client Mandate 042,APAC,2020-08-09,Active,Client Data Ops,2026-05-20,SG
+C0043,Client Mandate 043,EMEA,2023-04-09,Pending,Data Governance,2026-05-06,FR
+C0044,Client Mandate 044,APAC,2021-09-13,Active,Client Data Ops,2026-05-13,IN
+C0045,Client Mandate 045,EMEA,2024-11-04,Active,Portfolio Ops,2026-05-03,GB
+C0046,Client Mandate 046,APAC,2022-01-14,Dormant,Portfolio Ops,2026-05-03,SG
+C0047,Client Mandate 047,Americas,2024-09-11,Active,Data Governance,2026-05-15,US
+C0048,Client Mandate 048,EMEA,2025-01-08,Dormant,Client Data Ops,2026-05-09,GB
+C0049,Client Mandate 049,EMEA,2020-12-18,Active,Portfolio Ops,2026-05-11,GB
+C0050,Client Mandate 050,APAC,2022-04-18,Dormant,Client Data Ops,2026-05-09,IN
+C0051,Client Mandate 051,EMEA,2023-09-14,Active,Data Governance,2026-05-04,FR
+C0052,Client Mandate 052,EMEA,2026-02-06,Pending,Portfolio Ops,2026-05-07,FR
+C0053,Client Mandate 053,Americas,2024-09-12,Dormant,Data Governance,2026-05-05,CA
+C0054,Client Mandate 054,EMEA,2020-09-04,Pending,Data Governance,2026-05-07,GB
+C0055,Client Mandate 055,Americas,2023-01-19,Dormant,Client Data Ops,2026-05-15,CA
+C0056,Client Mandate 056,Americas,2019-07-20,Pending,Data Governance,2026-05-09,CA
+C0057,Client Mandate 057,APAC,2019-12-22,Active,Data Governance,2026-05-13,IN
+C0058,Client Mandate 058,EMEA,2020-04-21,Dormant,Data Governance,2026-05-12,DE
+C0059,Client Mandate 059,APAC,2026-04-09,Dormant,Data Governance,2026-05-18,JP
+C0060,Client Mandate 060,EMEA,2026-01-09,Active,Data Governance,2026-05-17,DE
+C0061,Client Mandate 061,EMEA,2022-04-07,Active,Data Governance,2026-05-14,DE
+C0062,Client Mandate 062,EMEA,2023-12-22,Dormant,Data Governance,2026-05-15,FR
+C0063,Client Mandate 063,EMEA,2020-05-23,Active,Client Data Ops,2026-05-08,FR
+C0064,Client Mandate 064,Americas,2024-02-14,Active,Data Governance,2026-05-15,US
+C0065,Client Mandate 065,EMEA,2025-04-17,Pending,Data Governance,2026-05-16,DE
+C0066,Client Mandate 066,Americas,2025-07-31,Dormant,Data Governance,2026-05-12,BR
+C0067,Client Mandate 067,EMEA,2024-03-28,Active,Data Governance,2026-05-09,GB
+C0068,Client Mandate 068,Americas,2021-12-03,Dormant,Data Governance,2026-05-01,BR
+C0069,Client Mandate 069,APAC,2025-06-26,Active,Portfolio Ops,2026-05-10,SG
+C0070,Client Mandate 070,Americas,2020-09-15,Dormant,Client Data Ops,2026-05-13,BR
+C0071,Client Mandate 071,EMEA,2024-03-25,Active,Client Data Ops,2026-05-14,GB
+C0072,Client Mandate 072,Americas,2024-02-25,Active,Client Data Ops,2026-05-12,US
+C0073,Client Mandate 073,APAC,2021-08-31,Active,Client Data Ops,2026-05-02,IN
+C0074,Client Mandate 074,EMEA,2020-03-29,Active,Data Governance,2026-05-13,DE
+C0075,Client Mandate 075,Americas,2023-04-14,Active,Data Governance,2026-05-16,BR
+C0076,Client Mandate 076,APAC,2020-09-16,Active,Client Data Ops,2026-05-09,SG
+C0077,Client Mandate 077,APAC,2024-03-19,Active,Portfolio Ops,2026-05-05,SG
+C0078,Client Mandate 078,APAC,2025-06-19,Active,Data Governance,2026-05-02,JP
+C0079,Client Mandate 079,EMEA,2020-06-26,Active,Data Governance,2026-05-15,FR
+C0080,Client Mandate 080,Americas,2020-12-04,Pending,Portfolio Ops,2026-05-03,US
+C0081,Client Mandate 081,Americas,2021-01-15,Active,Data Governance,2026-05-03,US
+C0082,Client Mandate 082,APAC,2020-02-07,Active,Client Data Ops,2026-05-13,JP
+C0083,Client Mandate 083,EMEA,2022-11-02,Active,Data Governance,2026-05-14,GB
+C0084,Client Mandate 084,Americas,2024-12-24,Active,Data Governance,2026-05-15,BR
+C0085,Client Mandate 085,APAC,2022-03-21,Pending,Portfolio Ops,2026-05-14,IN
+C0086,Client Mandate 086,EMEA,2022-04-20,Active,Client Data Ops,2026-05-03,GB
+C0087,Client Mandate 087,EMEA,2023-08-21,Active,Client Data Ops,2026-05-14,GB
+C0088,Client Mandate 088,EMEA,2021-11-02,Dormant,Portfolio Ops,2026-05-11,GB
+C0089,Client Mandate 089,EMEA,2024-07-05,Dormant,Client Data Ops,2026-05-02,GB
+C0090,,Americas,2022-01-17,Active,Client Data Ops,2026-05-07,US
+C0091,Client Mandate 091,Americas,2020-09-25,Active,Client Data Ops,2026-05-18,BR
+C0092,Client Mandate 092,APAC,2025-09-12,Pending,Data Governance,2026-05-19,JP
+C0093,Client Mandate 093,EMEA,2023-02-26,Active,Portfolio Ops,2026-05-16,FR
+C0094,Client Mandate 094,EMEA,2021-09-04,Pending,Portfolio Ops,2026-05-03,FR
+C0095,Client Mandate 095,Americas,2026-01-07,Active,Portfolio Ops,2026-05-16,BR
+C0096,Client Mandate 096,APAC,2021-11-19,Active,Data Governance,2026-05-14,JP
+C0097,,Americas,2019-11-21,Dormant,Client Data Ops,2026-05-10,CA
+C0098,Client Mandate 098,EMEA,2020-07-08,Active,Client Data Ops,2026-05-11,DE
+C0099,Client Mandate 099,Americas,2021-07-03,Active,Portfolio Ops,2026-05-19,BR
+C0100,,Americas,2020-08-30,Dormant,Data Governance,2026-05-17,CA
+C0101,Client Mandate 101,APAC,2023-10-23,Pending,Portfolio Ops,2026-05-01,JP
+C0102,Client Mandate 102,EMEA,2024-01-21,Pending,Data Governance,2026-05-12,FR
+C0103,Client Mandate 103,EMEA,2025-10-15,Active,Data Governance,2026-05-15,DE
+C0104,Client Mandate 104,EMEA,2021-03-30,Active,Portfolio Ops,2026-05-04,DE
+C0105,Client Mandate 105,APAC,2024-02-23,Active,Data Governance,2026-05-11,IN
+C0106,Client Mandate 106,Americas,2020-03-18,Dormant,Data Governance,2026-05-04,BR
+C0107,Client Mandate 107,EMEA,2023-01-25,Pending,Client Data Ops,2026-05-17,FR
+C0108,Client Mandate 108,EMEA,2020-01-11,Pending,Portfolio Ops,2026-05-11,DE
+C0109,Client Mandate 109,Americas,2025-05-26,Active,Client Data Ops,2026-05-04,BR
+C0110,Client Mandate 110,EMEA,2025-03-27,Pending,Portfolio Ops,2026-05-05,DE
+C0111,Client Mandate 111,APAC,2023-11-30,Active,Client Data Ops,2026-05-07,SG
+C0112,Client Mandate 112,APAC,2026-03-12,Active,Data Governance,2026-05-11,SG
+C0113,Client Mandate 113,Americas,2022-11-19,Active,Client Data Ops,2026-05-04,US
+C0114,Client Mandate 114,APAC,2021-10-01,Active,Data Governance,2026-05-13,IN
+C0115,Client Mandate 115,Americas,2021-09-03,Dormant,Data Governance,2026-05-07,CA
+C0116,Client Mandate 116,APAC,2024-11-08,Pending,Portfolio Ops,2026-05-10,JP
+C0117,Client Mandate 117,APAC,2025-03-19,Active,Portfolio Ops,2026-05-14,IN
+C0118,Client Mandate 118,Americas,2022-05-16,Active,Data Governance,2026-05-16,BR
+C0119,Client Mandate 119,EMEA,2021-11-17,Active,Portfolio Ops,2026-05-10,DE
+C0120,Client Mandate 120,APAC,2019-08-29,Active,Client Data Ops,2026-05-14,SG
+C0121,Client Mandate 121,Americas,2020-01-03,Active,Client Data Ops,2026-05-10,BR
+C0122,Client Mandate 122,EMEA,2023-09-07,Active,Portfolio Ops,2026-05-06,FR
+C0123,Client Mandate 123,APAC,2025-03-26,Pending,Portfolio Ops,2026-05-04,JP
+C0124,Client Mandate 124,EMEA,2024-08-01,Active,Data Governance,2026-05-05,FR
+C0125,Client Mandate 125,APAC,2020-02-09,Pending,Client Data Ops,2026-05-10,IN
+C0126,Client Mandate 126,Americas,2023-02-19,Dormant,Client Data Ops,2026-05-19,CA
+C0127,Client Mandate 127,Americas,2019-04-26,Pending,Data Governance,2026-05-17,CA
+C0128,Client Mandate 128,EMEA,2021-09-15,Active,Data Governance,2026-05-06,GB
+C0129,Client Mandate 129,Americas,2022-02-23,Active,Data Governance,2026-05-09,CA
+C0130,Client Mandate 130,Americas,2025-08-31,Pending,Client Data Ops,2026-05-04,US
+C0131,Client Mandate 131,APAC,2022-03-07,Dormant,Portfolio Ops,2026-05-11,SG
+C0132,Client Mandate 132,EMEA,2023-09-04,Active,Data Governance,2026-05-12,GB
+C0133,Client Mandate 133,Americas,2020-05-18,Pending,Data Governance,2026-05-16,US
+C0134,Client Mandate 134,Americas,2025-06-07,Dormant,Portfolio Ops,2026-05-19,US
+C0135,Client Mandate 135,APAC,2025-01-06,Active,Portfolio Ops,2026-05-18,JP
+C0136,Client Mandate 136,EMEA,2021-09-01,Active,Portfolio Ops,2026-05-07,DE
+C0137,Client Mandate 137,APAC,2021-07-17,Active,Client Data Ops,2026-05-09,SG
+C0138,Client Mandate 138,EMEA,2020-06-21,Active,Data Governance,2026-05-16,FR
+C0139,Client Mandate 139,EMEA,2022-08-25,Active,Portfolio Ops,2026-05-13,GB
+C0140,Client Mandate 140,APAC,2023-09-14,Active,Portfolio Ops,2026-05-08,IN
+C0141,Client Mandate 141,APAC,2024-03-16,Active,Data Governance,2026-05-13,SG
+C0142,Client Mandate 142,EMEA,2023-09-27,Active,Data Governance,2026-05-13,FR
+C0143,Client Mandate 143,EMEA,2021-08-31,Active,Data Governance,2026-05-15,FR
+C0144,Client Mandate 144,APAC,2022-07-18,Active,Client Data Ops,2026-05-08,JP
+C0145,Client Mandate 145,EMEA,2024-04-11,Active,Data Governance,2026-05-03,DE
+C0146,Client Mandate 146,APAC,2024-11-07,Dormant,Portfolio Ops,2026-05-15,JP
+C0147,Client Mandate 147,Americas,2021-04-29,Active,Portfolio Ops,2026-05-15,US
+C0148,Client Mandate 148,EMEA,2024-08-15,Active,Portfolio Ops,2026-05-11,DE
+C0149,Client Mandate 149,EMEA,2024-11-23,Dormant,Client Data Ops,2026-05-17,DE
+C0150,,APAC,2024-01-14,Active,Data Governance,2026-05-10,IN
+C0151,Client Mandate 151,Americas,2020-04-22,Pending,Portfolio Ops,2026-05-03,US
+C0152,Client Mandate 152,APAC,2023-02-16,Pending,Client Data Ops,2026-05-08,JP
+C0153,Client Mandate 153,EMEA,2022-02-24,Active,Data Governance,2026-05-17,FR
+C0154,Client Mandate 154,APAC,2025-10-21,Pending,Portfolio Ops,2026-05-16,IN
+C0155,Client Mandate 155,EMEA,2023-12-07,Active,Client Data Ops,2026-05-19,GB
+C0156,Client Mandate 156,APAC,2021-01-09,Pending,Portfolio Ops,2026-05-01,IN
+C0157,Client Mandate 157,Americas,2020-11-18,Dormant,Client Data Ops,2026-05-14,US
+C0158,Client Mandate 158,EMEA,2022-04-06,Active,Portfolio Ops,2026-05-15,FR
+C0159,Client Mandate 159,Americas,2020-02-23,Active,Data Governance,2026-05-03,US
+C0160,Client Mandate 160,Americas,2024-04-01,Active,Client Data Ops,2026-05-14,BR
+C0161,Client Mandate 161,Americas,2025-03-19,Dormant,Data Governance,2026-05-16,BR
+C0162,Client Mandate 162,APAC,2025-10-31,Active,Portfolio Ops,2026-05-15,IN
+C0163,Client Mandate 163,APAC,2024-12-18,Active,Client Data Ops,2026-05-13,IN
+C0164,Client Mandate 164,Americas,2020-12-13,Active,Client Data Ops,2026-05-19,US
+C0165,Client Mandate 165,EMEA,2019-12-13,Active,Client Data Ops,2026-05-08,FR
+C0166,Client Mandate 166,EMEA,2025-06-14,Active,Client Data Ops,2026-05-12,FR
+C0167,Client Mandate 167,EMEA,2022-10-24,Pending,Client Data Ops,2026-05-01,FR
+C0168,Client Mandate 168,EMEA,2025-06-08,Active,Data Governance,2026-05-05,GB
+C0169,Client Mandate 169,Americas,2020-05-15,Pending,Portfolio Ops,2026-05-13,BR
+C0170,Client Mandate 170,APAC,2025-06-15,Active,Client Data Ops,2026-05-06,JP
+C0171,Client Mandate 171,EMEA,2021-10-28,Active,Data Governance,2026-05-04,DE
+C0172,Client Mandate 172,EMEA,2025-10-21,Active,Portfolio Ops,2026-05-17,GB
+C0173,Client Mandate 173,EMEA,2021-02-16,Active,Data Governance,2026-05-17,GB
+C0174,Client Mandate 174,Americas,2019-12-07,Pending,Data Governance,2026-05-18,BR
+C0175,Client Mandate 175,Americas,2021-03-05,Dormant,Data Governance,2026-05-20,CA
+C0176,Client Mandate 176,EMEA,2024-06-19,Active,Data Governance,2026-05-14,GB
+C0177,Client Mandate 177,APAC,2020-05-23,Pending,Client Data Ops,2026-05-05,JP
+C0178,Client Mandate 178,APAC,2024-03-15,Active,Portfolio Ops,2026-05-05,SG
+C0179,Client Mandate 179,APAC,2021-01-07,Active,Portfolio Ops,2026-05-13,SG
+C0180,Client Mandate 180,Americas,2020-06-15,Dormant,Data Governance,2026-05-11,US
